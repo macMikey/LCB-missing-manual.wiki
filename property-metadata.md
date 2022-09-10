@@ -6,7 +6,7 @@ This is the label that will be used in the property inspector if the user prefer
 
 ## section
 This is the section that the property data will appear under. These correspond to the tabs in the property inspector.
-### Default: "Basic", which is the leftmost section
+###Default: "Basic", which is the leftmost section
 `metadata myProperty.section is "Colors"`
 
 ## editor

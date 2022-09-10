@@ -95,5 +95,137 @@ A variable definition defines a module-scope variable. In a widget module, such 
 
 The type specification for the variable is optional, if it is not specified the type of the variable is optional any meaning that it can hold any value, including being nothing.
 
+## Handler Def
+
+```
+ : 'handler' <Name: Identifier> '(' [ ParameterList ] ')' [ 'returns' <ReturnType: Type> ] SEPARATOR
+   { Statement }
+  'end' 'handler'
+```
+Handler definitions are used to define functions which can be called from LiveCode Builder code, invoked as a result of events triggering in a widget module, or called from LiveCode Script if public and inside a library module.
+
+There is no distinction between handlers which return a value and ones which do not, apart from the return type. Handlers can be called either in expression context, or in statement context. If a handler which returns no value (it is specified as returns nothing) is called in expression context then its value is nothing.
+
+```
+ParameterList
+ : { Parameter , ',' }
+Parameter
+ : ( 'in' | 'out' | 'inout' ) <Name: Identifier> [ 'as' <ParamType: Type>
+```
+The parameter list describes the parameters which can be passed to the handler. Handlers must be called with the correct number of parameters, using expressions which are appropriate to the mode.
+
+An in parameter means that the value from the caller is copied to the parameter variable in the callee handler.
+
+An out parameter means that no value is copied from the caller, and the value on exit of the callee handler is copied back to the caller on return.
+
+Note: It is a checked runtime error to return from a handler without ensuring all non-optional ‘out’ parameters have been assigned a value.
+
+An inout parameter means that the value from the caller is copied to the parameter variable in the callee handler on entry, and copied back out again on exit.
+The type of parameter is optional, if no type is specified it is taken to be optional any meaning it can be of any type.
+
+Note: Only assignable expressions can be passed as arguments to inout or out parameters. It is a checked compile-time error to pass a non-assignable expression to such a parameter.
+
+## Foreign Handlers
+```
+ForeignHandlerDefinition
+ : 'foreign' 'handler' <Name: Identifier> '(' [ ParameterList ] ')' [ 'returns' <ReturnType: Type> ) ] 'binds' 'to' <Binding: String>
+
+ForeignType
+ : Type
+ | 'CBool'
+ | 'CInt'
+ | 'CUInt'
+ | 'CFloat' 
+ | 'CDouble'
+```
+ A foreign handler definition binds an identifier to a handler defined in foreign code.
+Foreign handler definitions can contain more types in their parameters than elsewhere – those specified in the ForeignType clause. These allow low-level types to be specified making it easier to interoperate.
+
+Foreign types map to high-level types as follows:
+
+* `bool`: maps to boolean
+* `int` and `uint`: map to integer (number)
+* `float` and `double`: map to real (number)
+This mapping means that a foreign handler with a bool parameter say, will accept a boolean from LiveCode Builder code when called.
+
+At present, only C binding is allowed and follow these rules:
+
+* `any` type passes an MCValueRef
+* `nothing` type passes as the null pointer
+* `Boolean` type passes an MCBooleanRef
+* `Integer` type passes an MCNumberRef
+* `Real` type passes an MCNumberRef
+* `Number` type passes an MCNumberRef
+* `String` type passes an MCStringRef
+* `Data` type passes an MCDataRef
+* `Array` type passes an MCArrayRef
+* `List` type passes an MCProperListRef
+* `Pointer` type passes a void *
+* `CBool` type passes a bool (i.e. an int – pre-C99).
+* `CInt` type passes an int
+* `CUInt` type passes an unsigned int
+* `CFloat` type passes a float
+* `CDouble` type passes a double
+
+Modes map as follows:
+* `in` mode is just pass by value
+* `out` mode passes a pointer to a variable of one of the above types, the variable is uninitialized on entry
+* `inout` mode passes a pointer to a variable of one of the above types, the variable is initialized to a value on entry
+
+If the return type is of a Ref type, then it must be a copy.
+
+If an out parameter is of a Ref type, then it must be a copy (on exit)
+
+If an inout parameter is of a Ref type, then its existing value must be released, and replaced by a copy (on exit).
+
+The binding string for foreign handlers has the following form:
+```
+[lang:][library>][class.]function[!calling]
+```
+Here lang specifies the language (must be ‘c’ at the moment)
+
+Here library specifies the name of the library to bind to (if no library is specified a symbol from the engine executable is assumed).
+
+Here class is currently unused.
+
+Here function specifies the name of the function symbol to bind to (on Windows, the symbol must be unadorned, and so exported from the library by listing it in a DEF module).
+
+Here calling specifies the calling convention which can be one of:
+
+* default
+* stdcall
+* thiscall
+* fastcall
+* cdecl
+* pascal
+* register
+
+All but ‘default’ are Win32-only, and on Win32 ‘default’ maps to ‘cdecl’. If a Win32-only calling convention is specified on a non-Windows platform then it is taken to be ‘default’.
+
+Foreign handler’s bound symbols are resolved on first use and an error is thrown if the symbol cannot be found.
+
+Note: The current foreign handler definition is an initial version, mainly existing to allow binding to implementation of the syntax present in the standard language modules. It will be expanded and improved in a subsequent version to make it very easy to import and use functions (and types) from other languages including Objective-C (on Mac and iOS) and Java (on Android).
+Properties
+
+## Property
+```
+ : 'property' <Name: Identifier> 'get' <Getter: Identifier> [ 'set' <Setter: Identifier> ]
+```
+Property definitions can only appear in widget modules. They define a property which can be accessed from LiveCode Script in the usual way (e.g. the myProperty of widget 1).
+
+Both getter and setter clauses can use either a variable or handler identifier. If a variable identifier is used, then the property value is fetched (and stored) from that variable. If a handler identifier is used then a handler is called instead.
+
+A getter handler must take no arguments and return a value. A setter handler must take a single argument and return no value.
+
+The set clause is optional. If it is not present then the property is read-only.
+
+## Events
+```
+ : 'event' <Name: Identifier> '(' [ ParameterList ] ')' [ 'as' <ReturnType: Type> ]
+```
+Event definitions define a callable handler which calls back to the environment.
+
+Note: Whilst events can be defined they currently cannot be used. To send a message to the LiveCode Script environment use thedispatch command which allows sending messages to arbitrary LiveCode Script objects.
+
 # References
 [LCB Language Reference] (https://livecode.com/topic/livecode-builder-language-reference/)

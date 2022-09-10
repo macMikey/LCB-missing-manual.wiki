@@ -1,10 +1,7 @@
 ## item n of someVar
-*item* does not exist in lcb. instead, you have to write something like
 ```
 split someVar by "," into someVarAsAnArray
-repeat for each element someElement in someVarAsAnArray
-   --do something
-end repeat
+put element n of someVarAsAnArray into whatever
 ```
 
 ## repeat with i = 1 to n

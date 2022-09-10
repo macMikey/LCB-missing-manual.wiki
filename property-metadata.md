@@ -1,3 +1,4 @@
+property metadata is not the same as [widget or library metadata](https://github.com/macMikey/LCB-missing-manual/wiki/metadata)
 metadata affects how the property appears in the widgets property inspector
 
 ## label

@@ -74,9 +74,11 @@ The repeat with form repeats the body until the Counter variable reaches or cros
 Note: It is a checked runtime error to use expressions not evaluating to a number as Start, Finish or Step.
 The repeat for each form evaluates the Container expression, and then iterates through it in a custom manner depending on the Iterator syntax. For example:
 
+```
 repeat for each char tChar in "abcdef"
  -- do something with tChar
 end repeat
+```
 The next repeat statement terminates the current iteration of the enclosing loop and starts the next iteration of the loop, or exits if currently on the last iteration.
 
 The exit repeat statement terminates the current iteration of the enclosing loop, continuing execution at the statement after the enclosing loop’s end repeat.

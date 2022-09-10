@@ -78,5 +78,5 @@ The amount by which a numeric property should be incremented/decremented by any 
 metadata hilitedItem.step is "1"
 ```
 
-# References
+# references
 [Property data files](https://github.com/livecode/livecode-ide/blob/develop/Toolset/resources/supporting_files/property_definitions/PROPERTY_DEFINITIONS_README.md)

@@ -1,5 +1,4 @@
-# Metadata options
-property metadata affects how the property appears in the widgets property inspector
+metadata affects how the property appears in the widgets property inspector
 
 ## label
 This is the label that will be used in the property inspector if the user prefers to use readable labels instead of the property name.

@@ -6,7 +6,7 @@ This is the label that will be used in the property inspector if the user prefer
 
 ## section
 This is the section that the property data will appear under. These correspond to the tabs in the property inspector.
-###Default: "Basic", which is the leftmost section
+Default: "Basic", which is the leftmost section
 `metadata myProperty.section is "Colors"`
 
 ## editor
@@ -21,7 +21,7 @@ Controls whether the property appears in the property inspector.
 
 ##read_only
 Controls whether the property can be modified in the property inspector.
-### Default: false
+Default: false
 `metadata myProperty.read_only is "true"`
 
 ##group

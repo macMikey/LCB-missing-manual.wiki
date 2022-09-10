@@ -1,4 +1,4 @@
-## item
+## item n of someVar
 *item* does not exist in lcb. instead, you have to write something like
 ```
 split someVar by "," into someVarAsAnArray

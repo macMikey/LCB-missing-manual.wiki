@@ -1,4 +1,4 @@
-I was able to extract current versions of all docs from the LC binary. They are encoded in markdown.
+I was able to extract current versions of some docs from the LC binary. They are encoded in markdown.
 They are located at `/Contents/Tools/Documentation/guides/`
 * [Extending LiveCode Guide](https://livecode.com/topic/extending-livecode-guide/)
 * [LiveCode Builder Language Reference](https://livecode.com/topic/livecode-builder-language-reference/)

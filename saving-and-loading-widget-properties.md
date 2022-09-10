@@ -18,7 +18,7 @@ end handler
 ```
 
 ## OnLoad()
-* The array of saved properties is passed in as a parameter, and can be used to set the values of the private instance variables to the stored property values.
+The array of saved properties is passed in as a parameter, and can be used to set the values of the private instance variables to the stored property values.
 ```lc
 public handler OnLoad(in pProperties as Array)
  put pProperties["content"] into mContent

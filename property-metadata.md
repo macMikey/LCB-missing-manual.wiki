@@ -29,7 +29,7 @@ Properties can be grouped in the inspector so that they appear in the same row. 
 **I can find examples of this being used in a property data file [here](https://github.com/livecode/livecode-ide/blob/develop/Toolset/resources/supporting_files/property_definitions/com.livecode.interface.MultipleObjects.tsv) and [here](https://github.com/livecode/livecode-ide/blob/develop/Toolset/resources/supporting_files/property_definitions/com.livecode.interface.classic.Button.tsv), but not in any widgets, so I am guessing as to whether this syntax is proper or not**
 `metadata myProperty.group is "Align"`
 
-#default
+##default
 The default value for the property. When the object is created in the IDE (eg by dragging from the Tools palette), all properties are set to their defaults.
 Default values may use the execute: syntax. If they do, the script is executed, and the default value for the property is whatever is in the it variable afterward.
 Occurrences of \n in not-executable default values are replaced by return characters.

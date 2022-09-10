@@ -1,4 +1,5 @@
-metadata that can be defined for properties, that affects how they are treated in the property inspector
+# Metadata options
+property metadata affects how the property appears in the widgets property inspector
 
 ## label
 This is the label that will be used in the property inspector if the user prefers to use readable labels instead of the property name.
@@ -78,5 +79,5 @@ The amount by which a numeric property should be incremented/decremented by any 
 metadata hilitedItem.step is "1"
 ```
 
-### References
+# References
 [Property data files](https://github.com/livecode/livecode-ide/blob/develop/Toolset/resources/supporting_files/property_definitions/PROPERTY_DEFINITIONS_README.md)

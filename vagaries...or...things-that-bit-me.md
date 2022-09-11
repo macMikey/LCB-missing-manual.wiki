@@ -9,7 +9,7 @@ variable I as Integer --yep
 
 
 ## Debugging using the Extension Builder
-1. Each change to the source file requires that the file be re-loaded in the Extension Builder
+1. You do not have to re-load the .lcb file to re-build/re-test, but, there is no "clear" button for the output/log, and re-testing does not clear it, so the fastest way to get a clear output/log field is to re-load.
 2. The Extension Builder seems to stop after the first error that it encounters, so...yeah.
 
 ## Declaring vars

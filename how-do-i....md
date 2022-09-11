@@ -14,7 +14,7 @@ going down
 repeat with i from 1 down to n
 ```
 
-check if var *is **not** a number*
+## check if var *is **not** a number*
 ```
 not ( myVar is a number )
 ```

@@ -1,3 +1,4 @@
+(extracted from the LC 9.6.5 bundle)
 # Extending LiveCode
 
 ## Introduction

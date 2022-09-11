@@ -19,8 +19,33 @@ put element n of someVarAsAnArray into whatever
 ```
 
 
+## put empty into myVar
+Depending on what you intend to use myVar for, you can
+```
+variable myVar as array
+put the empty array into myVar
+```
+```
+variable myVar as data
+put the empty data into myVar
+```
+```
+variable myVar as list
+put the empty list into myVar
+```
+```
+variable myVar as string
+put the empty string into myVar
+```
+
+
+
+
 ## repeat with i = 1 to n
-you have to specify *up* or *down*
+you have to specify *up* or *down* ***and*** declare the loop counter variable as an integer
+1. declare the loop counter
+`variable i as integer`
+2. tell LCB which direction to count
 * going up
 ```
 repeat with i from 1 up to n

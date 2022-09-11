@@ -1,4 +1,4 @@
-or...things that tripped me up that i did not include in [how do i...](https://github.com/macMikey/LCB-missing-manual/wiki/how-do-i...)
+and not included in [how do i...](https://github.com/macMikey/LCB-missing-manual/wiki/how-do-i...)
 ## Case-Sensitivity
 * identifiers, i.e. vars and handlers, cannot be all lower-case
 ``` 

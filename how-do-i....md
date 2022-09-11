@@ -1,12 +1,14 @@
-It's not LiveCode Script. The syntax is different. In some ways, those differences are subtle.
+it's not LiveCode Script. the syntax is different. in some ways, those differences are subtle.
 
 ## item n of someVar
+you have to split the text into an array, first.
 ```
 split someVar by "," into someVarAsAnArray
 put element n of someVarAsAnArray into whatever
 ```
-
+you have to specify *up* or *down*
 ## repeat with i = 1 to n
+You have to 
 going up
 ```
 repeat with i from 1 up to n

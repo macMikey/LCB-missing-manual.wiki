@@ -1,5 +1,15 @@
 it's not LiveCode Script. the syntax is different. in some ways, those differences are subtle.
 
+## exit a handler
+You don't. You branch around to the bottom.
+
+
+## is not a number
+*is not* is not a thing. *not()* is a thing
+```
+not ( myVar is a number )
+```
+
 
 ## item n of someVar
 you have to split the text into an array, first.
@@ -18,11 +28,4 @@ repeat with i from 1 up to n
 * going down
 ```
 repeat with i from 1 down to n
-```
-
-
-## check if var is not a number
-*is not* is not a thing. *not()* is a thing
-```
-not ( myVar is a number )
 ```

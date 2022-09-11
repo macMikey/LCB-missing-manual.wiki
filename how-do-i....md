@@ -1,7 +1,8 @@
 it's not LiveCode Script. the syntax is different. in some ways, those differences are subtle.
 
 ## exit a handler
-You don't. You branch around to the bottom.
+* You don't. You branch around to the bottom.
+* You can use `next` to skip to the end of a loop, e.g. `next repeat`
 
 
 ## is not a number

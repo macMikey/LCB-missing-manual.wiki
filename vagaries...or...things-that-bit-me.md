@@ -5,8 +5,12 @@ or...things that tripped me up that i did not include in [how do i...](https://g
 variable i as Integer --nope
 variable I as Integer --yep
 ```
-* LCB is case-sensitive when it comes to language keywords, **but** identifiers are not.
+* Per the [LCB Language Reference](https://github.com/macMikey/LCB-missing-manual/wiki/LiveCode-Builder-Language-Reference,-9.6.5#case-sensitivity),LCB is case-sensitive when it comes to language keywords, **but** not when it comes to identifiers (var names, etc.).
 
+
+## Debugging using the Extension Builder
+1. Each change to the source file requires that the file be re-loaded in the Extension Builder
+2. The Extension Builder seems to stop after the first error that it encounters, so...yeah.
 
 ## Declaring vars
 unlike LCS, in which everything is an **any** or a **variant**, LCB is typed

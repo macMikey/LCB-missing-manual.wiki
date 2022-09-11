@@ -1,3 +1,5 @@
+It's not LiveCode Script. The syntax is different. In some ways, those differences are subtle.
+
 ## item n of someVar
 ```
 split someVar by "," into someVarAsAnArray

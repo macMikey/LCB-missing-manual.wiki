@@ -30,7 +30,7 @@ private handler Answer (in pPrompt as String, in pOKLabel as String, in pCancelL
    return the result
 end handler
 ```
-
+### Examples
 ```lc
 Answer ("Test" , "" , "" ) -- answer dialog with "OK" and "Cancel" buttons
 Answer ("Test" , "notOK" , "notCancel" ) -- answer dialog with "notOK" on the OK button and "notCancel" on the Cancel button

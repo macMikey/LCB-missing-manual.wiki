@@ -37,12 +37,13 @@ put element n of someVarAsAnArray into whatever
 here is a handler that will give you similar functionality
 ```
 ```
+
 ### Examples
 ```
 Message ( "test" , "into" )
 Message ( "test\r" , "before" )
 Message ( "test\r" , "after" )
-
+```
 
 ## put empty into myVar
 Depending on what you intend to use myVar for, you can

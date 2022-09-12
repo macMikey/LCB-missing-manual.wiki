@@ -2,6 +2,7 @@ it's not LiveCode Script. the syntax is different. in some ways, those differenc
 
 ## answer
 Here is a handler that will give you similar functionality to LCS **answer**. **NOTE:** This code cannot be executed until the `OnLoad()` and `OnCreate()` events achieve.
+* Don't forget to add a `use com.livecode.engine` at the top of your .lcb file
 ```
 private handler Answer (in pPrompt as String, in pOKLabel as String, in pCancelLabel as String) returns String
 	variable tCancelClause as String
@@ -61,6 +62,7 @@ put element n of someVarAsAnArray into whatever
 
 ## putting something into the message box
 here is a handler that will give you similar functionality. **NOTE:** This code cannot be executed until the `OnLoad()` and `OnCreate()` events achieve.
+* Don't forget to add a `use com.livecode.engine` at the top of your .lcb file
 ```
 private handler Message ( in pPrompt as String, in pBeforeAfterInto as String ) returns nothing
 	execute script "put \q" & pPrompt & "\q" && pBeforeAfterInto && "msg"

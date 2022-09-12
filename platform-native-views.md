@@ -1,0 +1,6 @@
+* [Native views for Android](https://github.com/macMikey/LCB-missing-manual/wiki/Extending-LiveCode,-9.6.5#android)
+* [Native views for ios](https://github.com/macMikey/LCB-missing-manual/wiki/Extending-LiveCode,-9.6.5#ios)
+* [Native views for mac](https://github.com/macMikey/LCB-missing-manual/wiki/Extending-LiveCode,-9.6.5#mac)
+* [Native views for windows](https://github.com/macMikey/LCB-missing-manual/wiki/Extending-LiveCode,-9.6.5#windows)
+* [Native views for Linux](https://github.com/macMikey/LCB-missing-manual/wiki/Extending-LiveCode,-9.6.5#linux)
+* [Native views for HTML5](https://github.com/macMikey/LCB-missing-manual/wiki/Extending-LiveCode,-9.6.5#html5)

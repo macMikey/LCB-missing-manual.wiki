@@ -18,10 +18,6 @@ if myVar is a string -- yes
 ```
 
 
-## execute script
-`execute script` allows you to make calls from LCB to LCS, ***but*** you cannot do this until the `OnLoad()` and `OnCreate()` events have achieved, so trying to output values, using the sample [Answer](https://github.com/macMikey/LCB-missing-manual/wiki/how-do-i...#answer) or [Message](https://github.com/macMikey/LCB-missing-manual/wiki/how-do-i...#answer) code in this wiki won't work.
-
-
 ## Handlers
 * `handler myHandler` is ended with `end handler` not `end myHandler`
 * all handler calls are treated as functions - always put parameters in parentheses

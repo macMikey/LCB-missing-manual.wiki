@@ -1,8 +1,34 @@
 it's not LiveCode Script. the syntax is different. in some ways, those differences are subtle.
 
 ## answer
-Here is a handler that will give you similar functionality to LCS **answer**
+Here is a handler that will give you similar functionality to LCS **answer**. **NOTE:** This code cannot be executed until the `OnLoad()` and `OnCreate()` events achieve.
 ```
+private handler Answer (in pPrompt as String, in pOKLabel as String, in pCancelLabel as String) returns String
+	variable tCancelClause as String
+	variable tOKClause as String
+
+	-- <manage button labels>
+		if ( pCancelLabel is empty and pOKLabel is empty ) then
+			-- assume ok and cancel are both to be assigned
+			put "\qOK\q" into tOKClause
+			put "\qCancel\q" into tCancelClause
+		else if pCancelLabel is empty then
+			-- ok defined, but cancel is not, so assume only ok used
+			put the empty string into tCancelClause
+			put "\q" & pOKLabel & "\q" into tOKClause
+		else if pOKLabel is empty then
+			put "\qOK\q" into tOKClause
+			put "\q" & pCancelLabel & "\q" into tCancelClause
+		else 
+			-- both defined
+			put "\q" & pOKLabel & "\q" into tOKClause
+			put "\q" & pCancelLabel & "\q" into tCancelClause
+		end if --pCancelLabel is empty and pOKLabel is empty
+   --</manage button labels>
+
+   execute script "answer \q" & pPrompt & "\q with " & tOKClause && "and" && tCancelClause &"; return it"
+   return the result
+end handler
 ```
 ### Examples
 ```lc
@@ -40,7 +66,6 @@ private handler Message ( in pPrompt as String, in pBeforeAfterInto as String ) 
 	execute script "put \q" & pPrompt & "\q" && pBeforeAfterInto && "msg"
 end handler
 ```
-
 ### Examples
 ```
 Message ( "test" , "into" )

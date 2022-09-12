@@ -6,6 +6,7 @@ variable i as Integer --nope
 variable I as Integer --yep
 ```
 * Per the [LCB Language Reference](https://github.com/macMikey/LCB-missing-manual/wiki/LiveCode-Builder-Language-Reference,-9.6.5#case-sensitivity),LCB is case-sensitive when it comes to language keywords, **but** not when it comes to identifiers (var names, etc.).
+* commands are lowercase, which means, even though you have to use uppercase when declaring a variable, you use lowercase to coerce or to check its type.
 
 
 ## Debugging using the Extension Builder

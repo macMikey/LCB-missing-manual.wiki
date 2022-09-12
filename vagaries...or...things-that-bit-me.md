@@ -6,8 +6,16 @@ after going through the widget course, and checking the manual, these are things
 variable i as Integer --nope
 variable I as Integer --yep
 ```
+* The [LCB Style Guide](https://github.com/macMikey/LCB-missing-manual/wiki/LiveCode-Builder-Style-Guide,-9.6.5), frowns on this style, and would instead have you call it tI. Is it mandatory? No.
 * Per the [LCB Language Reference](https://github.com/macMikey/LCB-missing-manual/wiki/LiveCode-Builder-Language-Reference,-9.6.5#case-sensitivity),LCB is case-sensitive when it comes to language keywords, **but** not when it comes to identifiers (var names, etc.).
-* commands are lowercase, which means, even though you have to use uppercase when declaring a variable, you use lowercase to coerce or to check its type.
+* commands are lowercase, which means, even though you have to use uppercase the type when declaring a variable, you use lowercase to coerce or to check its type.
+```
+variable myVar as string -- NO
+variable myVar as String -- yes
+
+if myVar is a String -- NO
+if myVar is a string -- yes
+```
 
 
 ## execute script
@@ -23,6 +31,13 @@ variable I as Integer --yep
 [handler types](https://github.com/macMikey/LCB-missing-manual/wiki/LiveCode-Builder-Language-Reference,-9.6.5#handler-types)
 
 [handler syntax](https://github.com/macMikey/LCB-missing-manual/wiki/LiveCode-Builder-Language-Reference,-9.6.5#handlers)
+
+
+## `is not`, `is not a`
+* `is not a` (for checking a variable type, for instance) is not valid, ever.
+* `is not` is ok: comparing values or objects, or these uses: `is not empty`, `is not nothing`, `is not within`, `is not among`
+* In most other circumstances, though, you are going to be stuck writing `not` with `is`, like if you are trying to write `myVar is not a String`, instead you have to write `not (myVar is a String)`
+* Check the dictionary for when `is not` is valid. Just search `is not`
 
 
 ## Rebuilding during debugging using the Extension Builder

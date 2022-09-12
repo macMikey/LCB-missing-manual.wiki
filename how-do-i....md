@@ -26,6 +26,11 @@ private handler Answer (in pPrompt as String, in pOKLabel as String, in pCancelL
       end if --pCancelLabel is empty and pOKLabel is empty
    --</manage button labels>
 
+   execute script "answer \q" & pPrompt & "\q with " & tOKClause && "and" && tCancelClause &"; return it"
+   return the result
+end handler
+```
+
 ```lc
 Answer ("Test" , "" , "" ) -- answer dialog with "OK" and "Cancel" buttons
 Answer ("Test" , "notOK" , "notCancel" ) -- answer dialog with "notOK" on the OK button and "notCancel" on the Cancel button
@@ -33,10 +38,6 @@ Answer ("Test" , "OK!" , "" ) -- answer dialog with just an OK button labeled "O
 Answer ("Test" , "" , "No" ) -- answer dialog with "OK" on the OK button and "No" on the Cancel button
 ```
 
-   execute script "answer \q" & pPrompt & "\q with " & tOKClause && "and" && tCancelClause &"; return it"
-   return the result
-end handler
-```
 
 ## exit a handler
 * You don't. You branch around to the bottom.

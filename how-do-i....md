@@ -26,7 +26,7 @@ private handler Answer (in pPrompt as String, in pOKLabel as String, in pCancelL
       end if --pCancelLabel is empty and pOKLabel is empty
    --</manage button labels>
 
-```
+```lc
 Answer ("Test" , "" , "" ) -- answer dialog with "OK" and "Cancel" buttons
 Answer ("Test" , "notOK" , "notCancel" ) -- answer dialog with "notOK" on the OK button and "notCancel" on the Cancel button
 Answer ("Test" , "OK!" , "" ) -- answer dialog with just an OK button labeled "OK!"

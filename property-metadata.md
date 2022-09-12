@@ -22,6 +22,20 @@ This is the editor to be used to edit the property. See the [Extending LiveCode]
 metadata myProperty.editor is "com.livecode.pi.number"
 ```
 
+
+## subeditor
+I don't see any reference to this, but it is used in the navbar, for example
+```lc
+metadata itemNames.subeditor is "com.livecode.pi.string"
+```
+
+
+## delimiter
+Also not documented, that I can see
+```lc
+metadata.itemNames.delimiter is ","
+```
+
 ## user_visible
 Controls whether the property appears in the property inspector.
 Default: true

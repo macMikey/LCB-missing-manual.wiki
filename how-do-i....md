@@ -34,8 +34,11 @@ put element n of someVarAsAnArray into whatever
 
 
 ## putting something into the message box
-here is a handler that will give you similar functionality
+here is a handler that will give you similar functionality. **NOTE:** This code cannot be executed until the `OnLoad()` and `OnCreate()` events achieve.
 ```
+private handler Message ( in pPrompt as String, in pBeforeAfterInto as String ) returns nothing
+	execute script "put \q" & pPrompt & "\q" && pBeforeAfterInto && "msg"
+end handler
 ```
 
 ### Examples

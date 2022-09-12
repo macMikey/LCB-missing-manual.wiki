@@ -2,3 +2,4 @@
 * The syntax is `execute script Script [ in Object ] [ with Arguments ]`
 * Don't forget to add a `use com.livecode.engine` at the top of your .lcb file
 * `execute script` cannot be called until the `OnCreate()` and `OnLoad()` events have achieved
+* ***HOWEVER***, you **CAN** use `execute:` syntax to assign the default value of a property

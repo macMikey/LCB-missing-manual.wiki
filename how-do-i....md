@@ -1,6 +1,7 @@
 it's not LiveCode Script. the syntax is different. in some ways, those differences are subtle.
 
 ## answer
+Here is a handler that will give you similar functionality to LCS **answer**
 ```
 ```
 ### Examples
@@ -30,6 +31,17 @@ you have to split the text into an array, first.
 split someVar by "," into someVarAsAnArray
 put element n of someVarAsAnArray into whatever
 ```
+
+
+## putting something into the message box
+here is a handler that will give you similar functionality
+```
+```
+### Examples
+```
+Message ( "test" , "into" )
+Message ( "test\r" , "before" )
+Message ( "test\r" , "after" )
 
 
 ## put empty into myVar

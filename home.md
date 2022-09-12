@@ -5,3 +5,4 @@ Pages I want to get to, faster
 * [property metadata](https://github.com/macMikey/LCB-missing-manual/wiki/property-metadata)
 * [how do i](https://github.com/macMikey/LCB-missing-manual/wiki/how-do-i...)
 * [vagaries - things that bit me](https://github.com/macMikey/LCB-missing-manual/wiki/vagaries...or...things-that-bit-me)
+* [References](https://github.com/macMikey/LCB-missing-manual/wiki/references)

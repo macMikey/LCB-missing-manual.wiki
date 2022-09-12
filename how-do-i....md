@@ -4,8 +4,8 @@ it's not LiveCode Script. the syntax is different. in some ways, those differenc
 in testing...
 ```
 handler Answer (in pPrompt as String, in pOKLabel as String, in pCancelLabel as String) returns String
-   var tCancelClause as String
-   var tOKClause as String
+   variable tCancelClause as String
+   variable tOKClause as String
 
    -- <manage button labels>
       if ( pCancelLabel is empty and pOKLabel is empty ) then

@@ -1,5 +1,37 @@
 it's not LiveCode Script. the syntax is different. in some ways, those differences are subtle.
 
+## answer
+```
+handler Answer (in pPrompt as String, in pOKLabel as String, in pCancelLabel as String) returns String
+   -- <declarations>
+      var tCancelClause as String
+      var tOKClause as String
+   -- </declarations>
+
+   -- <manage button labels>
+      if ( pCancelLabel is empty and pOKLabel is empty ) then
+         -- assume ok and cancel are both to be assigned
+         put "\qOK\q" into tOKClause
+         put "\qCancel\q" into tCancelClause
+      else if pCancelLabel is empty then
+         -- ok defined, but cancel is not, so assume only ok used
+         put the empty string into tCancelClause
+         put "\q" & pOKLabel & "\q" into tOKClause
+      else if pOKLabel is empty then
+         put "\qOK\q" into tOKClause
+         put "\q" & pCancelLabel & "\q" into tCancelClause
+      else 
+         -- both defined
+         put "\q" & pOKLabel & "\q" into tOKClause
+         put "\q" & pCancelLabel & "\q" into tCancelClause
+      end if --pCancelLabel is empty and pOKLabel is empty
+   --</manage button labels>
+
+   execute script "answer \q" & pPrompt & "\q with " & tOKClause && "and" && tCancelClause &"; return it"
+   return the result
+end handler
+```
+
 ## exit a handler
 * You don't. You branch around to the bottom.
 * You can use `next` to skip to the end of a loop, e.g. `next repeat`

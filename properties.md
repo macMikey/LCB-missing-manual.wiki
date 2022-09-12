@@ -4,28 +4,11 @@
 
 Property Inspector Panel | Property Name
 --|--
-Basic | name
-Basic | kind
-Basic | tooltip
-Basic | visible
-Basic | disabled
-Colors | ink
-Colors | blendLevel
-Size and Position | lockLoc
-Size and Position | width
-Size and Position | height
-Size and Position | location
-Size and Position | left
-Size and Position | top
-Size and Position | right
-Size and Position | bottom
-Size and Position | layer
-Text | textFont
-Text | textSize
-Advanced | layerMode
-Advanced | behavior
-Advanced | traversalOn
-Advanced | number
+Basic | name<br>kind<br>tooltip<br>visible<br>disabled
+Colors | ink<br>blendLevel
+Size and Position | lockLoc<br>width<br>height<br>location<br>left<br>top<br>right<br>bottom<br>layer
+Text | textFont<br>textSize
+Advanced | layerMode<br>behavior<br>traversalO<br>number
 
 # Optional Properties
 There are [other standard LiveCode properties that must be specified as being available to the widget - but they do not need to be defined with the `property` keyword](https://lessons.livecode.com/m/98524/l/1325187-accessing-livecode-properties-in-a-widget#accessible-livecode-properties)

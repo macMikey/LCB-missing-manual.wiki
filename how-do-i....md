@@ -24,7 +24,7 @@ private handler Answer (in pPrompt as String, in pOKLabel as String, in pCancelL
 			put "\q" & pOKLabel & "\q" into tOKClause
 			put "\q" & pCancelLabel & "\q" into tCancelClause
 		end if --pCancelLabel is empty and pOKLabel is empty
-   --</manage button labels>
+	-- </manage button labels>
 
    execute script "answer \q" & pPrompt & "\q with " & tOKClause && "and" && tCancelClause &"; return it"
    return the result

@@ -2,4 +2,4 @@
 * The syntax is `execute script Script [ in Object ] [ with Arguments ]`
 * Don't forget to add a `use com.livecode.engine` at the top of your .lcb file
 * `execute script` cannot be called while `OnCreate()`, `OnLoad()`, or `OnPaint()` handlers are running.
-* ***HOWEVER***, you **CAN** use `execute:` syntax to assign the default value of a property
+* You **CAN** use `execute:` syntax to assign the default value of a property.

@@ -51,7 +51,7 @@ Setter | Yes | Yes | MUST, one only | NONE
 
 
 ## Type coercion issues (coercing a var to the same type)
-using `formatted as string` on a String will cause a silent failure. See the `mTest formatted as string` line in the `Answer` call. If you change all the types, and leave the `mTest formatted as string`, everything works. Note that this code uses the [Answer](https://github.com/macMikey/LCB-missing-manual/wiki/how-do-i...#answer) example
+using `formatted as string` on a String will cause a silent failure. See the `mTest formatted as string` line in the `Answer` call. If you change all the types, and leave the `mTest formatted as string`, everything works. Note that this code uses the [Answer](https://github.com/macMikey/LCB-missing-manual/wiki/how-do-i...#answer) "How Do I" code.
 ```
 private variable mTest as String
 

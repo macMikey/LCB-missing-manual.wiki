@@ -48,3 +48,16 @@ Setter | Yes | Yes | MUST, one only | NONE
 2. The Extension Builder seems to stop after the first error that it encounters, so...yeah.
 
 [more on typing](https://github.com/macMikey/LCB-missing-manual/wiki/LiveCode-Builder-Language-Reference,-9.6.5#variables)
+
+
+## Type coercion issues (coercing a var to the same type)
+Let's say you write the following, because I did while conducting some testing:
+```
+private variable mTest as String
+
+handler setTest(in pTest as String) returns nothing
+	put pTest into mTest
+	Answer ("mTest is:"&&mTest formatted as string,"","")
+end handler
+```
+The `mTest formatted as string` will cause the above to fail silently. [Bug 23933](https://quality.livecode.com/show_bug.cgi?id=23933)

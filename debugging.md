@@ -1,8 +1,8 @@
 (this is in progress, just accumulating notes)
 
-Answer()
-Message()
-log Value [ with arguments ]
+* Answer()
+* Message()
+* log Value [ with arguments ]
 e.g.
 ```
 variable tList as List

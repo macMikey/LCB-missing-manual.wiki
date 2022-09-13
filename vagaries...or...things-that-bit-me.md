@@ -36,6 +36,13 @@ if myVar is a string -- yes
 * Check the dictionary for when `is not` is valid. Just search `is not`
 
 
+## property getters and setters
+From [LCB Language Reference](https://github.com/macMikey/LCB-missing-manual/wiki/LiveCode-Builder-Language-Reference,-9.6.5#properties)
+>**Both** getter and setter clauses can use **either a variable or handler identifier**. If a variable identifier is used, then the property value is fetched (and stored) from that variable. If a handler identifier is used then a handler is called instead.
+>
+>A **getter** handler must **take no arguments** and **return a value**. A setter handler must take a **single** argument and **return no value**.
+
+
 ## Rebuilding during debugging using the Extension Builder
 1. You do not have to re-load the .lcb file to re-build/re-test, but, there is no "clear" button for the output/log, and re-testing does not clear it, so the fastest way to get a clear output/log field is to re-load.
 2. The Extension Builder seems to stop after the first error that it encounters, so...yeah.

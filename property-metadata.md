@@ -61,7 +61,7 @@ metadata myProperty.group is "Align"
 * The default value for the property. When the object is created in the IDE (eg by dragging from the Tools palette), all properties are set to their defaults.
 * Default values may use the execute: syntax. If they do, the script is executed, and the default value for the property is whatever is in the it variable afterward.
 * Occurrences of \n in not-executable default values are replaced by return characters.
-* **Note:** Even though the above information is from the [Property data files](https://github.com/livecode/livecode-ide/blob/develop/Toolset/resources/supporting_files/property_definitions/PROPERTY_DEFINITIONS_README.md), this does not seem to be accurate. The only time that the default value seems to be applied is if the developer right-clicks on a property in the Property Inspector, and chooses **Reset To Default**
+* Properties can be reset to their default in the PI by right-clicking on the value and choosing "Reset to Default"
 ```lc
 metadata hiliteColor.default is "10,95,244"
 ```

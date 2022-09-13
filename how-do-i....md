@@ -1,7 +1,7 @@
 it's not LiveCode Script. the syntax is different. in some ways, those differences are subtle.
 
 ## answer
-Here is a handler that will give you similar functionality to LCS **answer**. **NOTE:** This code cannot be executed until the `OnCreate()` and `OnLoad()`  events achieve.
+Here is a handler that will give you similar functionality to LCS **answer**. **NOTE:** This code cannot be executed while the `OnCreate()`, `OnLoad()`, or `OnPaint()`  events are active.
 * Don't forget to add a `use com.livecode.engine` at the top of your .lcb file
 ```
 private handler Answer (in pPrompt as String, in pOKLabel as String, in pCancelLabel as String) returns String
@@ -60,19 +60,29 @@ put element n of someVarAsAnArray into whatever
 ```
 
 
-## putting something into the message box
-here is a handler that will give you similar functionality. **NOTE:** This code cannot be executed until the `OnCreate()` and `OnLoad()` events achieve.
+## message box
+here is a handler that will give you similar functionality. **NOTE:** This code cannot be executed while the `OnCreate()`, `OnLoad()`, or `OnPaint()`  events are active.
 * Don't forget to add a `use com.livecode.engine` at the top of your .lcb file
+* You cannot embed a "\r" when throwing your message over the wall, for some reason, so you have to use `beforeLine` or `afterLine` if you want your message to be on a separate line before or after the contents of the message box.
 ```
 private handler Message ( in pPrompt as String, in pBeforeAfterInto as String ) returns nothing
+	-- can't embed a "\r" when sending over the wall into LCS, so have to have extra options like these
+	if pBeforeAfterInto is "beforeLine" then
+		execute script "put cr before msg"
+		put "before" into pBeforeAfterInto
+	else if pBeforeAfterInto is "afterLine" then
+		execute script "put cr after msg"
+		put "after" into pBeforeAfterInto
+	end if
+
 	execute script "put \q" & pPrompt & "\q" && pBeforeAfterInto && "msg"
 end handler
 ```
 ### Examples
 ```
 Message ( "test" , "into" )
-Message ( "test\r" , "before" )
-Message ( "test\r" , "after" )
+Message ( "test" , "beforeLine" )
+Message ( "test" , "afterLine" )
 ```
 
 ## put empty into myVar

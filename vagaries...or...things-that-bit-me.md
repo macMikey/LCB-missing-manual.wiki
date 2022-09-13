@@ -51,13 +51,13 @@ Setter | Yes | Yes | MUST, one only | NONE
 
 
 ## Type coercion issues (coercing a var to the same type)
-Let's say you write the following, because I did while conducting some testing:
+using `formatted as string` on a String will cause a silent failure. See the `mTest formatted as string` line in the `Answer` call. If you change all the types, and leave the `mTest formatted as string`, everything works. Note that this code uses the [Answer](https://github.com/macMikey/LCB-missing-manual/wiki/how-do-i...#answer) example
 ```
 private variable mTest as String
 
 handler setTest(in pTest as String) returns nothing
 	put pTest into mTest
-	Answer ("mTest is:"&&mTest formatted as string,"","")
+	Answer ( "mTest is:" && mTest formatted as string , "" , "" ) -- mTest formatted as string causes silent failure
 end handler
 ```
 The `mTest formatted as string` will cause the above to fail silently. [Bug 23933](https://quality.livecode.com/show_bug.cgi?id=23933)

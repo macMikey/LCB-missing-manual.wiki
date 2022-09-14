@@ -16,6 +16,11 @@ variable myVar as String -- yes
 if myVar is a String -- NO
 if myVar is a string -- yes
 ```
+* ***BUT WAIT THERE'S MORE***: formatting booleans as strings requires the uppercase **S**tring
+```
+format 1=0 as string -- NO
+format 1=0 as String - yes, yes, yes
+```
 
 
 ## Handlers

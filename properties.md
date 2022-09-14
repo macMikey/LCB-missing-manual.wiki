@@ -2,7 +2,7 @@
 ### There are other reserved words that are not in the dictionary but are nonetheless reserved.
  If you attempt to use a property, and it does not behave as you would expect, type the name into the script editor, and see if it changes colors.
 # Included Properties
-* There are a number of [properties that all widgets have available](https://lessons.livecode.com/m/98524/l/1325187-accessing-livecode-properties-in-a-widget#basic-livecode-properties).f
+* There are a number of [properties that all widgets have available](https://lessons.livecode.com/m/98524/l/1325187-accessing-livecode-properties-in-a-widget#basic-livecode-properties).
 * According to the [style guide](https://github.com/macMikey/LCB-missing-manual/wiki/LiveCode-Builder-Style-Guide,-9.6.5#host-control-properties) these should not have a `property` definition, but should have `metadata` to assign them to the Property Inspector.
 
 Property Inspector Panel | Property Name

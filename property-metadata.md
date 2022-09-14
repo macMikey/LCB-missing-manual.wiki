@@ -96,4 +96,4 @@ metadata hilitedItem.step is "1"
 ```
 
 # references
-[Property data files](https://github.com/livecode/livecode-ide/blob/develop/Toolset/resources/supporting_files/property_definitions/PROPERTY_DEFINITIONS_README.md)
+These are supposed to be identical to those in [Property data files](https://github.com/livecode/livecode-ide/blob/develop/Toolset/resources/supporting_files/property_definitions/PROPERTY_DEFINITIONS_README.md), but note that in the files, the underscores are replaced by spaces.

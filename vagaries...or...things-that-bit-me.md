@@ -8,7 +8,7 @@ variable I as Integer --yep
 ```
 * The [LCB Style Guide](https://github.com/macMikey/LCB-missing-manual/wiki/LiveCode-Builder-Style-Guide,-9.6.5), frowns on this style, and would instead have you call it tI. Is it mandatory? No.
 * Per the [LCB Language Reference](https://github.com/macMikey/LCB-missing-manual/wiki/LiveCode-Builder-Language-Reference,-9.6.5#case-sensitivity),LCB is case-sensitive when it comes to language keywords, **but** not when it comes to identifiers (var names, etc.).
-* commands are lowercase, which means, even though you have to use uppercase the type when declaring a variable, you use lowercase to coerce or to check its type.
+* commands are lowercase, which means, even though you have to use uppercase the type when declaring a variable, you use lowercase to coerce or to check its type, sometimes.
 ```
 variable myVar as string -- NO
 variable myVar as String -- yes

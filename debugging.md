@@ -15,7 +15,8 @@ push the result onto tList
 log "Widget %@ has id %@" with tList
 ```
 
-then in the script of the widget...
+* it seems that most of the time, the output from `log` goes to the lcb test "console".
+* however the dictionary entry on log says on the scripting side, to use the following to capture the log entries.
 ```
 on logChanged pLog
     write pLog to stdout -- or put, or answer

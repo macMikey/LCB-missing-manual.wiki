@@ -43,6 +43,9 @@ Type | Can be a variable | Can be a handler | Argument in | Return Value
 Getter | Yes | Yes | NONE | MUST
 Setter | Yes | Yes | MUST, one only | NONE
 
+## property names
+I have [two lists of property names that LCB states are to be handled with care](https://github.com/macMikey/LCB-missing-manual/wiki/properties), however those lists are not complete. If you attempt to use a property name, and it does not show up in the PI as you would expect, you might be using an already-defined property name, so see the [properties page](https://github.com/macMikey/LCB-missing-manual/wiki/properties) for advice on managing them, and then submit an issue so we can add it to the list.
+
 ## Rebuilding during debugging using the Extension Builder
 1. You do not have to re-load the .lcb file to re-build/re-test, but, there is no "clear" button for the output/log, and re-testing does not clear it, so the fastest way to get a clear output/log field is to re-load.
 2. The Extension Builder seems to stop after the first error that it encounters, so...yeah.

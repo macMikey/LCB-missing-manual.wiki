@@ -36,6 +36,18 @@ if myVar is a string -- yes
 * Check the dictionary for when `is not` is valid. Just search `is not`
 
 
+## Parsing
+* the `optional` keyword can be your friend. `optional` means that a variable of a given type can be that type or `nothing` (null). This is useful, when, for example you are trying to determine if a string represents a number or not, because ***if you do not use `optional` in this case, trying to parse the string will not throw an error. it will simply stop executing your code, silently.***
+```
+variable tNum as optional Number
+
+parse "aaaa" as number into tNum -- will stop execution if you did not use the OPTIONAL keyword
+if tNum is nothing then
+	put 0 into tNum
+end if
+```
+
+
 ## property getters and setters
 From [LCB Language Reference](https://github.com/macMikey/LCB-missing-manual/wiki/LiveCode-Builder-Language-Reference,-9.6.5#properties)
 Type | Can be a variable | Can be a handler | Argument in | Return Value

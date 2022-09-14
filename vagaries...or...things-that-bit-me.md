@@ -76,3 +76,8 @@ handler setTest(in pTest as String) returns nothing
 end handler
 ```
 The `mTest formatted as string` will cause the above to fail silently. [Bug 23933](https://quality.livecode.com/show_bug.cgi?id=23933)
+
+
+## Integer≡Number≡Real
+Waaaaaay down in the [discussion of types](https://github.com/macMikey/LCB-missing-manual/wiki/LiveCode-Builder-Language-Reference,-9.6.5#types) there is this note:
+>Note: Integer and Real are currently the same as Number.

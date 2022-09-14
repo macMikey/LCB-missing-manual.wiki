@@ -1,4 +1,5 @@
-### These lists are not complete. For example, `margins` is an optional property that does not appear in the list, below. If you attempt to use a property, and it does not behave as you would expect, type the name into the script editor, and see if it changes colors. There are other reserved words that are not in the dictionary but are nonetheless reserved.
+### These lists are not complete. For example, `margins` is an optional property that does not appear in the lists, below.
+### If you attempt to use a property, and it does not behave as you would expect, type the name into the script editor, and see if it changes colors. There are other reserved words that are not in the dictionary but are nonetheless reserved.
 
 # Included Properties
 * There are a number of [properties that all widgets have available](https://lessons.livecode.com/m/98524/l/1325187-accessing-livecode-properties-in-a-widget#basic-livecode-properties).f

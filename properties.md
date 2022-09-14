@@ -96,7 +96,7 @@ There are [other standard LiveCode properties that must be specified as being av
 * visible
 * width
 
-# Keywords
+# Keywords/Reserved words as properties
 If you use a keyword as a property name, it seems that you should include it in quotes, e.g.
 `property "opaque" get mShowBackground set setShowBackground`
 but that syntax is not described in the [tokens section of the LiveCode Builder Language Reference](https://github.com/macMikey/LCB-missing-manual/wiki/LiveCode-Builder-Language-Reference,-9.6.5#tokens)

@@ -10,6 +10,13 @@ They are located in the binary at `/Contents/Tools/Documentation/guides/`
 
 # Widgets Course
 [Widgets Course](https://livecode.com/account/learning/widget-course)
+* Hello World Library
+* Extended Hello World Library
+* Rotated Text Widget
+* Extended Rotated Text Widget
+* Pie Chart Widget
+* Modifying the Line Graph Widget
+* Additional Resources
 
 # LiveCode Global Webinars
 These are paywalled, and included here for reference for members of the community who have purchased access to them.

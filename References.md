@@ -22,10 +22,35 @@ They are located in the binary at `/Contents/Tools/Documentation/guides/`
 These are paywalled, and included here for reference for members of the community who have purchased access to them.
 ## LiveCode Global 2017
 
-[Day 3: Building Widgets with Ali Lloyd](https://livecode.com/topic/building-widgets-day-4-ali-lloyd-7pm/)
+[Day 1: Building Widgets with Ali Lloyd](https://livecode.com/topic/building-widgets-ali-lloyd-7pm/)
 * Math-Minimal Koch snowflake
 * Imitate an OS-native checkbox
 * Animated checkbox
 * Handler variables
 * Android-native button
 * Other android widgets via Java FFI
+
+[Day 2: Building Widgets with Ali Lloyd](https://livecode.com/topic/building-widgets-ali-lloyd-7pm-3/)
+* Vertical Segmented Control
+* Developing Android-native widgets in depth: RatingBar
+* Infinite LiveCode: Android Native Field
+* Return to custom Java resources
+
+[Day 3: Building Widgets with Ali Lloyd](https://livecode.com/topic/building-widgets-day-4-ali-lloyd-7pm/)
+* Segmented control toggleHilites property
+* Loading custom Java resources
+* Palette actions tab navigation
+* Infinite LiveCode Objective-C: First Examples
+
+[Day 4: Building Widgets with Ali Lloyd](https://livecode.com/topic/building-widgets-ali-lloyd-3-30pm/)
+* iOS native field
+* Child Widgets
+* Cross-platform native widgets
+
+[Day 5: Building an SVG Widget with Mark Waddingham](https://livecode.com/topic/building-an-svg-widget-mark-waddingham-3-30pm/)
+* Vector graphics
+
+[Day 5: Building Widgets with Ali Lloyd(https://livecode.com/topic/building-widgets-ali-lloyd-7pm-4/)
+* Widget properties
+* Native code inclusions
+* Compiling java snippets

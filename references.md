@@ -1,5 +1,5 @@
-# Documents
-***NOTE: The references below are to versions of the manuals that are on LC's website but...they are not current. I was able to extract current versions of some docs from the LC binary. They are the versions that are on wiki pages.***
+# documents
+***NOTE: The references below are to versions of the manuals that are on LiveCode's website but...they are not current.  I was able to extract current versions of some docs from the LiveCode binary. They are the versions that are on wiki pages.***
 They are located in the binary at `/Contents/Tools/Documentation/guides/`
 * [LiveCode Builder Course](https://livecode.com/topic/introduction-2/)
 * [Extending LiveCode Guide](https://livecode.com/topic/extending-livecode-guide/)

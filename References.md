@@ -47,8 +47,6 @@ These are paywalled, and included here for reference for members of the communit
 * Child Widgets
 * Cross-platform native widgets
 
-[Day 5: Building an SVG Widget with Mark Waddingham](https://livecode.com/topic/building-an-svg-widget-mark-waddingham-3-30pm/)
-* Vector graphics
 
 [Day 5: Building Widgets with Ali Lloyd](https://livecode.com/topic/building-widgets-ali-lloyd-7pm-4/)
 * Widget properties

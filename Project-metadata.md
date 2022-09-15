@@ -21,7 +21,7 @@ description | simple description of the use/purpose
 platforms | which platforms the module is available on (used with the inclusions dialog?)
 os | which OS's the module can be used on
 preferredSize | (for widgets) a string in the form x,y to be used when the widget is first created in a stack
-svgicon | (for widgets) the icon to be used in the toolbox for the widget
+svgicon | (for widgets) the icon to be used in the toolbox, the extensions manager, and, presumably, the inclusions panel of the standalone application settings
 
 ## Example:
 ```

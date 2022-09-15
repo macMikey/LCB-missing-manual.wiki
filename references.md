@@ -8,6 +8,7 @@ They are located in the binary at `/Contents/Tools/Documentation/guides/`
 * [LiveCode Documentation Format Reference](https://livecode.com/topic/livecode-documentation-format/)
 * [LiveCode Property Data Files](https://github.com/livecode/livecode-ide/blob/develop/Toolset/resources/supporting_files/property_definitions/PROPERTY_DEFINITIONS_README.md)
 
+# Widgets Course
 [Widgets Course](https://livecode.com/account/learning/widget-course)
 
 [LiveCode Global Webinar]

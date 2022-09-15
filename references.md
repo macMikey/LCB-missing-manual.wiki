@@ -11,5 +11,5 @@ They are located in the binary at `/Contents/Tools/Documentation/guides/`
 # Widgets Course
 [Widgets Course](https://livecode.com/account/learning/widget-course)
 
-[LiveCode Global Webinar]
+# LiveCode Global Webinars
 These are paywalled, and included here for reference for members of the community who have purchased access to them.

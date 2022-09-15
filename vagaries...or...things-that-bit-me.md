@@ -36,6 +36,12 @@ if myVar is a string -- yes
 * Check the dictionary for when `is not` is valid. Just search `is not`
 
 
+## LiveCode Script number passing to LiveCode Builder
+Numbers are sent as strings from LiveCode Script to LiveCode Builder. This includes numerically-indexed arrays, so you have to
+* parse the string as a number on the way in
+* format the number as a string on the way out
+
+
 ## Parsing
 * the `optional` keyword can be your friend. `optional` means that a variable of a given type can be that type or `nothing` (null). This is useful, when, for example you are trying to determine if a string represents a number or not, because ***if you do not use `optional` in this case, trying to parse the string will not throw an error. it will simply stop executing your code, silently.***
 ```

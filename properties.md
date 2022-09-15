@@ -14,7 +14,7 @@ Text | textFont<br>textSize
 Advanced | layerMode<br>behavior<br>traversalO<br>number
 
 # Optional Properties
-There are [other standard LiveCode properties that must be specified as being available to the widget - but they do not need to be defined with the `property` keyword](https://lessons.livecode.com/m/98524/l/1325187-accessing-livecode-properties-in-a-widget#accessible-livecode-properties)
+There are [other standard LiveCode properties that must be specified as being available to the widget - but they are not declared with the `property` keyword](https://lessons.livecode.com/m/98524/l/1325187-accessing-livecode-properties-in-a-widget#accessible-livecode-properties). You must add the metadata for the Property Inspector, though.
 
 * abbrevId
 * abbrevName

@@ -22,7 +22,7 @@ They are located in the binary at `/Contents/Tools/Documentation/guides/`
 These are paywalled, and included here for reference for members of the community who have purchased access to them.
 ## LiveCode Global 2017
 
-* [Day 3: Building Widgets with Ali Lloyd] (https://livecode.com/topic/building-widgets-day-4-ali-lloyd-7pm/)
+[Day 3: Building Widgets with Ali Lloyd](https://livecode.com/topic/building-widgets-day-4-ali-lloyd-7pm/)
 * Math-Minimal Koch snowflake
 * Imitate an OS-native checkbox
 * Animated checkbox

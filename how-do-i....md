@@ -63,6 +63,14 @@ put element n of someVarAsAnArray into whatever
 ## library respond to the object calling the library
 `post <message> to the caller`
 
+If you are calling a native library, you should first grab the caller
+```
+variable tCaller as String
+put the caller into tCaller
+```
+and then you can post the message to `tCaller`, if it exists.
+
+
 
 ## message box
 here is a handler that will give you similar functionality. **NOTE:** This code cannot be executed while the `OnCreate()`, `OnLoad()`, or `OnPaint()`  events are active.

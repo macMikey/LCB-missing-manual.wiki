@@ -6,7 +6,60 @@
 * [References](https://github.com/macMikey/LCB-missing-manual/wiki/Property-Editors/_edit#references)
 
 
+
 # Built-in Property Editors
+
+Name | Description | Default Appearance | Optional Appearance
+-- | -- | -- | --
+com.livecode.pi.script |
+com.livecode.pi.stackfiles |
+com.livecode.pi.file |
+com.livecode.pi.svgicon |
+com.livecode.pi.datagrid |
+com.livecode.pi.nudge |
+com.livecode.pi.color |
+com.livecode.pi.pattern |
+com.livecode.pi.colorwithalpha |
+com.livecode.pi.svgiconfilter |
+com.livecode.pi.customprops |
+com.livecode.pi.distribute |
+com.livecode.pi.gradient |
+com.livecode.pi.point |
+com.livecode.pi.decorations |
+com.livecode.pi.relayer |
+com.livecode.pi.textcontents |
+com.livecode.pi.geometry |
+com.livecode.pi.multiplechoice |
+com.livecode.pi.boolean |
+com.livecode.pi.dimension |
+com.livecode.pi.gradientramp |
+com.livecode.pi.imageid |
+com.livecode.pi.text |
+com.livecode.pi.editorlist |
+com.livecode.pi.font |
+com.livecode.pi.number |
+com.livecode.pi.textalign |
+com.livecode.pi.timezone |
+com.livecode.pi.align |
+com.livecode.pi.navbar |
+com.livecode.pi.datagridcolumns |
+com.livecode.pi.dgcolumnbehavior |
+com.livecode.pi.filelist |
+com.livecode.pi.graphiceffect |
+com.livecode.pi.equalize |
+com.livecode.pi.aligncenter |
+com.livecode.pi.array |
+com.livecode.pi.textstyle |
+com.livecode.pi.radiogroup |
+com.livecode.pi.action |
+com.livecode.pi.string |
+com.livecode.pi.enum |
+com.livecode.pi.set |
+
+
+
+
+
 
 
 # Location in the LiveCode Bundle 
@@ -14,6 +67,8 @@ The property editors are generally located at
 `Contents/Tools/Toolset/palettes/inspector/editors/com.livecode.pi.*`
 
 **NOTE** There are also editors that are not enumerated, above. example. com.livecode.pi.integer
+
+
 
 
 # Creating Custom Property Editors
@@ -41,8 +96,13 @@ editorOptions |
 editorValue |
 editorWidth |
 
+
+
 # Extending LiveCode's Property getters and setters
+
 * Implemented in `revIDELibrary`, in case you need to add some novel behavior.
+
+
 
 
 # Notes for building up this wiki page:
@@ -83,6 +143,8 @@ also in /behaviors/com.pi.editorlist.livecodescript we have
 ```
 
 
+
 # References
+
 * [LiveCode Global 2018 Day 1: Hacking the IDE: properties, with Elanor Buchanan](https://livecode.com/topic/hacking-the-ide-properties-elanor-buchanan-2pm/) - this presentation is paywalled.
 * [Property Definition Data Files](https://github.com/livecode/livecode-ide/blob/develop/Toolset/resources/supporting_files/property_definitions/PROPERTY_DEFINITIONS_README.md)

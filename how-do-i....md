@@ -60,6 +60,10 @@ put element n of someVarAsAnArray into whatever
 ```
 
 
+## library respond to the object calling the library
+`post <message> to the caller`
+
+
 ## message box
 here is a handler that will give you similar functionality. **NOTE:** This code cannot be executed while the `OnCreate()`, `OnLoad()`, or `OnPaint()`  events are active.
 * Don't forget to add a `use com.livecode.engine` at the top of your .lcb file

@@ -2,11 +2,11 @@
 ***NOTE: The references below are to versions of the manuals that are on LiveCode's website but...they are not current.  I was able to extract current versions of some docs from the LiveCode binary. They are the versions that are on wiki pages.***
 They are located in the binary at `/Contents/Tools/Documentation/guides/`
 * [LiveCode Builder Course](https://livecode.com/topic/introduction-2/)
-* [Extending LiveCode Guide](https://livecode.com/topic/extending-livecode-guide/)
-* [LiveCode Builder Language Reference](https://livecode.com/topic/livecode-builder-language-reference/)
-* [LiveCode Builder Style Guide](https://livecode.com/topic/livecode-builder-style-guide/)
+* [Extending LiveCode Guide](https://github.com/macMikey/LCB-missing-manual/wiki/Extending-LiveCode)
+* [LiveCode Builder Language Reference](https://github.com/macMikey/LCB-missing-manual/wiki/LiveCode-Builder-Language-Reference)
+* [LiveCode Builder Style Guide](https://github.com/macMikey/LCB-missing-manual/wiki/LiveCode-Builder-Style-Guide)
 * [LiveCode Builder Bytecode Reference](https://github.com/macMikey/LCB-missing-manual/wiki/LiveCode-Builder-Bytecode-Reference)
-* [LiveCode Documentation Format Reference](https://livecode.com/topic/livecode-documentation-format/)
+* [LiveCode Documentation Format Reference](https://github.com/macMikey/LCB-missing-manual/wiki/LiveCode-Documentation-Format-Reference)
 * [LiveCode Property Data Files](https://github.com/livecode/livecode-ide/blob/develop/Toolset/resources/supporting_files/property_definitions/PROPERTY_DEFINITIONS_README.md)
 
 # Widgets Course

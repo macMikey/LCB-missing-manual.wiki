@@ -65,4 +65,5 @@ These are paywalled, and included here for reference for members of the communit
 
 ## LiveCode Global 2018
 [Day 1: Hacking the IDE with Elanor Buchanan]
-* Property definitions in the IDE
+* Property definitions in the IDE (used for configuring the Property inspector)
+

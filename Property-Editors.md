@@ -7,7 +7,6 @@ For non-widget LiveCode objects, these can be found in
 * .tsv files, one line per property:
 * propertyInfo.txt contains base info about object properties
 * Each of the files `com.livecode.interface.classic.<objtype>` contain information on object properties in the context of the given object type.
-* The Property Inspector and property editors are LiveCode Script objects/stacks, etc.
 
 Item Name|Format|Description
 --|--|--

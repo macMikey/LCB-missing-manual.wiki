@@ -20,3 +20,8 @@ Options | comma-delimited | for an `enum` (i.e. a list of options) property - se
 Min | numeric | minimum numeric value. If both a minimum and maximum value are specified, a slider will appear next to the property value for users to use, as well as a field.
 Max | numeric | maxinum numeric value. If both a minimum and maximum value are specified, a slider will appear next to the property value for users to use, as well as a field.
 Step | numeric | The amount by which a numeric property should be changed. Specifying this will show a stepper control next to the property value, as well as a field.
+
+
+# References
+[LiveCode Global 2018 Day 1: Hacking the IDE: properties, with Elanor Buchanan](https://livecode.com/topic/hacking-the-ide-properties-elanor-buchanan-2pm/) - this presentation is paywalled.
+[Property Definition Data Files](https://github.com/livecode/livecode-ide/blob/develop/Toolset/resources/supporting_files/property_definitions/PROPERTY_DEFINITIONS_README.md)

@@ -80,4 +80,36 @@ These are paywalled, and included here for reference for members of the communit
 * Adding a property to the Property Inspector
 * Creating custom property editors
 
+[Day 2: Cross-Platform Widget Structure with Ali Lloyd](https://livecode.com/topic/cross-platform-widget-structure-ali-lloyd-2pm/)
+* `NativeView`
+* `DestroyView`
+* `UpdateView`
+* Android Button Implementation
+* iOS Button Implementation
+* Mac Button Implementation
+* Emscripten Button Implementation
+* Linux Button Implementation
+* Windows Button Implementation
+* Shared Module
 
+[Day 3: Writing a Ruler Widget with Elanor Buchanan](https://livecode.com/topic/writing-a-ruler-widget-elanor-buchanan-2pm/)
+* Properties
+* Modules
+* Metadata
+* More Properties
+* Setter
+* Getter
+* OnPaint()
+
+[Day 4: TreeView Widget Modifiecation with Elanor Buchanan](https://livecode.com/topic/treeview-widget-modification-elanor-buchanan-2pm/)
+* Adding Features
+* Adding Libraries
+* Adding Properties
+* Enhancing Appearance
+
+[Day 6: A Simple Gesture Library in LCB with Elanor Buchanan](https://livecode.com/topic/a-simple-gesture-library-in-lcb-elanor-buchanan-3-30pm/)
+* Panning
+* Pinch/Zoom
+* Rotate
+* Recording Touches
+* Gestures

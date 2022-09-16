@@ -1,6 +1,8 @@
-* As of this writing, there is no documentation on the property editors.
-* Also, there is a `subeditor` - to document
-
+# Contents
+* [Location in the LiveCode Bundle](https://github.com/macMikey/LCB-missing-manual/wiki/Property-Editors/_edit#property-editors)
+* [Property Editors](https://github.com/macMikey/LCB-missing-manual/wiki/Property-Editors/_edit#property-editors)
+* [Extending LiveCode's Property Getters and Setters](https://github.com/macMikey/LCB-missing-manual/wiki/Property-Editors/_edit#property-getters-and-setters)
+* [References](https://github.com/macMikey/LCB-missing-manual/wiki/Property-Editors/_edit#references)
 
 
 # Location in the LiveCode bundle 
@@ -33,7 +35,7 @@ editorOptions |
 editorValue |
 editorWidth |
 
-# Property getters and setters
+# Extending LiveCode's Property getters and setters
 * Implemented in `revIDELibrary`, in case you need to add some novel behavior.
 
 

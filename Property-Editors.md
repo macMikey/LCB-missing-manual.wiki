@@ -16,7 +16,7 @@ Section | | Corresponds to a tab in the Property Inspector
 Editor | | The editor to be used to edit the property
 User Visible | boolean | Controls whether the property appears in the Property Inspector
 Read Only | boolean | Controls whether the property can be modified in the Property Inspector
-Group | | Grouped properties will appear in the same row, if possible. All properties that specify the same group will be affected. The group name is not visible.
+Group | | Grouped properties will appear in the same row, if possible. All properties that specify the same group will be affected. The group name will appear in the Property Inspector.
 Default | | Default value assigned when the object is created in the IDE (i.e. by dragging from the Tools palette). Default values may use the `execute:` syntax. If they do, the script is executed, and the contents of the *it* variable are becomes the default value for the property.
 Options | comma-delimited | for an `enum` (i.e. a list of options) property - selected from a popup menu.<br>To display a different value in the menu than what is assigned to the property after it is selected, use a colon between the assigned value value and the displayed value, e.g. `opt1:Option 1,opt2:Option 2`
 Min | numeric | minimum numeric value. If both a minimum and maximum value are specified, a slider will appear next to the property value for users to use, as well as a field.
@@ -36,10 +36,10 @@ The property editors are generally located at
 
 Handler Name | Description
 --|--
-editorInitialize |
-editorResize |
-editorUpdate |
-valueChanged |
+editorInitialize | Handles any initial setup of the editor
+editorResize | Called when the Property Inspector is resized. Use this handler to control layout of the elements in the editor.
+editorUpdate | Called when the property value is set, including:<br>* Property Inspector Opens<br>* Property is set in script
+valueChanged | Called when the value of the property changes
 
 * There are a number of editor properties that can be set and used by both the editor and the Property Inspector.
 
@@ -48,7 +48,7 @@ Editor Property Name | Description
 editorDefault |
 editorEffective |
 editorEnabled |
-editorMinWidth |
+editorMinWidth | Minimum width of the editor. Useful for when grouping properties, for example, to ensure they all appear on the same line.
 editorMaxWidth |
 editorOptions |
 editorValue |

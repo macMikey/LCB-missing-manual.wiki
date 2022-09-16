@@ -29,7 +29,7 @@ They are located in the binary at `/Contents/Tools/Documentation/guides/`
 
 
 # LiveCode Global Webinars
-These are paywalled, and included here for reference for members of the community who have purchased access to them.
+These are paywalled, and included here for reference for members of the community who have purchased access to them through various bundles or other means.
 
 ## LiveCode Global 2017
 

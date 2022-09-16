@@ -54,6 +54,8 @@ editorOptions |
 editorValue |
 editorWidth |
 
+# Property getters and setters
+* Implemented in `revIDELibrary`, in case you need to add some novel behavior.
 
 
 # Notes for building up this wiki page:

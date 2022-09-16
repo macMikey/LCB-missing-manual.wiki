@@ -1,12 +1,15 @@
-* as of this writing, there is no documentation on the property editors.
-let's see if we can fix that.
-* also, there is a `subeditor`
+* As of this writing, there is no documentation on the property editors.
+* Also, there is a `subeditor` - to document
 
-# Location in the LCBundle 
+# Property Definition Files
+These can be found in
+`Contents/Tools/Toolset/resources/supporting_files/property_definitions`
+
+# Location in the LiveCode bundle 
 The property editors are generally located at
-`Tools/Toolset/palettes/inspector/editors/com.livecode.pi.*`
+`Contents/Tools/Toolset/palettes/inspector/editors/com.livecode.pi.*`
 
-**NOTE** there are editors that are not enumerated, above. example. com.livecode.pi.integer
+**NOTE** There are also editors that are not enumerated, above. example. com.livecode.pi.integer
 
 In /behaviors/revinspectorgroupbehavior.livecodescript we have
 ```
@@ -43,3 +46,6 @@ also in /behaviors/com.pi.editorlist.livecodescript we have
       put "com.livecode.pi.number" into tEditorType
    end if
 ```
+
+# References
+[LiveCode Global 2018 Day 1: Hacking the IDE: properties, with Elanor Buchanan](https://livecode.com/topic/hacking-the-ide-properties-elanor-buchanan-2pm/) - this presentation is paywalled.

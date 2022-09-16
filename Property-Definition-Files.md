@@ -1,5 +1,5 @@
 # Property Definition Files
-This article is included for completeness and future-proofing. LiveCode has previously stated that the LiveCode Builder property metadata functionality will eventually be replaced by these files, which are used for non-widget objects in LiveCode.
+This article is included for completeness and future-proofing. LiveCode has previously stated that the LiveCode Builder property metadata functionality will eventually be replaced by these files, which are used for non-widget objects in LiveCode. The property metadata based on this design.
 
 Property Definition files are located at `Contents/Tools/Toolset/resources/supporting_files/property_definitions`
 * .tsv files, one line per property:

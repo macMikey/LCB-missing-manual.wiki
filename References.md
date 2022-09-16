@@ -61,3 +61,8 @@ These are paywalled, and included here for reference for members of the communit
 * Android Speech to Text
 * AAR inclusions
 * Map widget (including cross-platform structure, Android AAR, and LiveCode Builder Aggregates)
+
+
+## LiveCode Global 2018
+[Day 1: Hacking the IDE with Elanor Buchanan]
+* Property definitions in the IDE

@@ -1,6 +1,6 @@
 Welcome to the LCB-missing-manual wiki!
 
-LiveCode Builder is LiveCode's second language, designed to bring stricter syntax, widget-building, and foreign/native API access closer to the level of LiveCode Script.
+LiveCode Builder is LiveCode's second language, designed to bring widget-building, and foreign/native API access closer to the level of LiveCode Script.
 
 BUT
 

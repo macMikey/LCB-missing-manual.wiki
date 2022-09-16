@@ -49,6 +49,15 @@ These are paywalled, and included here for reference for members of the communit
 
 
 [Day 5: Building Widgets with Ali Lloyd](https://livecode.com/topic/building-widgets-ali-lloyd-7pm-4/)
-* Widget properties
+* Widget properties and forwards/backwards compatibility
 * Native code inclusions
 * Compiling java snippets
+* Fingerprint Library example
+* Android wav recorder
+
+[Day 6: Building Widgets with Ali Lloyd (https://livecode.com/topic/building-widgets-ali-lloyd-7-30pm/)
+* Send/Post from libraries
+* The caller
+* Android Speech to Text
+* AAR inclusions
+* Map widget (including cross-platform structure, Android AAR, and LiveCode Builder Aggregates)

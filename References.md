@@ -67,5 +67,7 @@ These are paywalled, and included here for reference for members of the communit
 [Day 1: Hacking the IDE with Elanor Buchanan](https://livecode.com/topic/hacking-the-ide-properties-elanor-buchanan-2pm/)
 * Property definitions in the IDE (used for configuring the Property inspector)
 * Property Editors
+* Adding a property to the Property Inspector
+* Creating custom property editors
 
 

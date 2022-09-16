@@ -2,10 +2,9 @@
 * Also, there is a `subeditor` - to document
 
 # Property Definition Files
-These can be found in
+For non-widget LiveCode objects, these can be found in
 `Contents/Tools/Toolset/resources/supporting_files/property_definitions`
-.tsv files, one line per property:
-* Property Data Files: property data for each non-widget LiveCode object
+* .tsv files, one line per property:
 * propertyInfo.txt contains base info about object properties
 * Each of the files `com.livecode.interface.classic.<objtype>` contain information on object properties in the context of the given object type.
 * The Property Inspector and property editors are LiveCode Script objects/stacks, etc.
@@ -32,6 +31,33 @@ The property editors are generally located at
 
 **NOTE** There are also editors that are not enumerated, above. example. com.livecode.pi.integer
 
+# Property Editors
+* Each editor is a stack with a group called "template", and a script-only-stack to be used as a behavior for the editor.
+* Behaviors must implement 4 basic handlers, as well as any custom code for the editor:
+
+Handler Name | Description
+--|--
+editorInitialize |
+editorResize |
+editorUpdate |
+valueChanged |
+
+* There are a number of editor properties that can be set and used by both the editor and the Property Inspector.
+
+Editor Property Name | Description
+--|--
+editorDefault |
+editorEffective |
+editorEnabled |
+editorMinWidth |
+editorMaxWidth |
+editorOptions |
+editorValue |
+editorWidth |
+
+
+
+# Notes for building up this wiki page:
 In /behaviors/revinspectorgroupbehavior.livecodescript we have
 ```
    // Some editors are only slight variants of each other. In this case 

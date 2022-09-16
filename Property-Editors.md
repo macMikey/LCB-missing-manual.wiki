@@ -1,8 +1,12 @@
 # Contents
+* [Built-in Property Editors](https://github.com/macMikey/LCB-missing-manual/wiki/Property-Editors/_edit#built-in-property-editors)
 * [Location in the LiveCode Bundle](https://github.com/macMikey/LCB-missing-manual/wiki/Property-Editors/_edit#property-editors)
 * [Creating Custom Property Editors](https://github.com/macMikey/LCB-missing-manual/wiki/Property-Editors/_edit#creating-custom-property-editors)
 * [Extending LiveCode's Property Getters and Setters](https://github.com/macMikey/LCB-missing-manual/wiki/Property-Editors/_edit#property-getters-and-setters)
 * [References](https://github.com/macMikey/LCB-missing-manual/wiki/Property-Editors/_edit#references)
+
+
+# Built-in Property Editors
 
 
 # Location in the LiveCode Bundle 
@@ -10,6 +14,7 @@ The property editors are generally located at
 `Contents/Tools/Toolset/palettes/inspector/editors/com.livecode.pi.*`
 
 **NOTE** There are also editors that are not enumerated, above. example. com.livecode.pi.integer
+
 
 # Creating Custom Property Editors
 If you want to either have a separate panel (tab) for the properties for your widget or you want to implement a property type that the other editors cannot support, you are going to be creating a custom editor.
@@ -76,6 +81,7 @@ also in /behaviors/com.pi.editorlist.livecodescript we have
       put "com.livecode.pi.number" into tEditorType
    end if
 ```
+
 
 # References
 * [LiveCode Global 2018 Day 1: Hacking the IDE: properties, with Elanor Buchanan](https://livecode.com/topic/hacking-the-ide-properties-elanor-buchanan-2pm/) - this presentation is paywalled.

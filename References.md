@@ -56,7 +56,7 @@ These are paywalled, and included here for reference for members of the communit
 * Android wav recorder
 
 [Day 6: Building Widgets with Ali Lloyd](https://livecode.com/topic/building-widgets-ali-lloyd-7-30pm/)
-* Send/Post from libraries
+* `send` / `post` from libraries
 * The caller
 * Android Speech to Text
 * AAR inclusions

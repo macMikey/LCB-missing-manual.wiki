@@ -60,10 +60,10 @@ put element n of someVarAsAnArray into whatever
 ```
 
 
-## library respond to the object calling the library
+## library: respond to the object calling the library
 `post <message> to the caller`
 
-If you are calling a native library, you should first grab the caller
+If you are calling a native library, you should first grab the caller, because there may be a delay or other events that interrupt the library handler.
 ```
 variable tCaller as String
 put the caller into tCaller

@@ -1,5 +1,5 @@
 # Contents
-* [Built-in Property Editors](https://github.com/macMikey/LCB-missing-manual/wiki/Property-Editors/_edit#built-in-property-editors)
+* [Built-In Property Editors](https://github.com/macMikey/LCB-missing-manual/wiki/Property-Editors/_edit#built-in-property-editors)
 * [Location in the LiveCode Bundle](https://github.com/macMikey/LCB-missing-manual/wiki/Property-Editors/_edit#property-editors)
 * [Creating Custom Property Editors](https://github.com/macMikey/LCB-missing-manual/wiki/Property-Editors/_edit#creating-custom-property-editors)
 * [Extending LiveCode's Property Getters and Setters](https://github.com/macMikey/LCB-missing-manual/wiki/Property-Editors/_edit#property-getters-and-setters)
@@ -7,57 +7,54 @@
 
 
 
-# Built-in Property Editors
+# Built-In Property Editors
 
 Name | Description | Default Appearance | Optional Appearance
 -- | -- | -- | --
-com.livecode.pi.script |
-com.livecode.pi.stackfiles |
-com.livecode.pi.file |
-com.livecode.pi.svgicon |
-com.livecode.pi.datagrid |
-com.livecode.pi.nudge |
-com.livecode.pi.color |
-com.livecode.pi.pattern |
-com.livecode.pi.colorwithalpha |
-com.livecode.pi.svgiconfilter |
-com.livecode.pi.customprops |
-com.livecode.pi.distribute |
-com.livecode.pi.gradient |
-com.livecode.pi.point |
-com.livecode.pi.decorations |
-com.livecode.pi.relayer |
-com.livecode.pi.textcontents |
-com.livecode.pi.geometry |
-com.livecode.pi.multiplechoice |
-com.livecode.pi.boolean |
-com.livecode.pi.dimension |
-com.livecode.pi.gradientramp |
-com.livecode.pi.imageid |
-com.livecode.pi.text |
-com.livecode.pi.editorlist |
-com.livecode.pi.font |
-com.livecode.pi.number |
-com.livecode.pi.textalign |
-com.livecode.pi.timezone |
-com.livecode.pi.align |
-com.livecode.pi.navbar |
-com.livecode.pi.datagridcolumns |
-com.livecode.pi.dgcolumnbehavior |
-com.livecode.pi.filelist |
-com.livecode.pi.graphiceffect |
-com.livecode.pi.equalize |
-com.livecode.pi.aligncenter |
-com.livecode.pi.array |
-com.livecode.pi.textstyle |
-com.livecode.pi.radiogroup |
-com.livecode.pi.action |
-com.livecode.pi.string |
-com.livecode.pi.enum |
-com.livecode.pi.set |
-
-
-
+com.livecode.pi.action |||
+com.livecode.pi.align |||
+com.livecode.pi.aligncenter |||
+com.livecode.pi.array |||
+com.livecode.pi.boolean |||
+com.livecode.pi.color |||
+com.livecode.pi.colorwithalpha |||
+com.livecode.pi.customprops |||
+com.livecode.pi.datagrid |||
+com.livecode.pi.datagridcolumns |||
+com.livecode.pi.decorations |||
+com.livecode.pi.dgcolumnbehavior |||
+com.livecode.pi.dimension |||
+com.livecode.pi.distribute |||
+com.livecode.pi.editorlist |||
+com.livecode.pi.enum |* Comma-delimited list of values to choose from<br>* Naked comma denotes an empty value||
+com.livecode.pi.equalize |||
+com.livecode.pi.file |||
+com.livecode.pi.filelist |||
+com.livecode.pi.font |||
+com.livecode.pi.geometry |||
+com.livecode.pi.gradient |||
+com.livecode.pi.gradientramp |||
+com.livecode.pi.graphiceffect |||
+com.livecode.pi.imageid |||
+com.livecode.pi.multiplechoice |||
+com.livecode.pi.navbar |||
+com.livecode.pi.nudge |||
+com.livecode.pi.number |||
+com.livecode.pi.pattern |||
+com.livecode.pi.point |||
+com.livecode.pi.radiogroup |||
+com.livecode.pi.relayer |||
+com.livecode.pi.script |||
+com.livecode.pi.set |||
+com.livecode.pi.stackfiles |||
+com.livecode.pi.string |||
+com.livecode.pi.svgicon |||
+com.livecode.pi.svgiconfilter |||
+com.livecode.pi.text |||
+com.livecode.pi.textalign |||
+com.livecode.pi.textcontents |||
+com.livecode.pi.textstyle |||
+com.livecode.pi.timezone |||
 
 
 
@@ -81,26 +78,29 @@ Handler Name | Description
 editorInitialize | Handles any initial setup of the editor
 editorResize | Called when the Property Inspector is resized. Use this handler to control layout of the elements in the editor.
 editorUpdate | Called when the property value is set, including:<br>* Property Inspector Opens<br>* Property is set in script
-valueChanged | Called when the value of the property changes
+valueChanged | * Call when the value of the property changes to process it.<br>* The following lines are necessary to cause the property to be applied:<br>`set the editorValue of me to ...`<br>`updateProperty`
 
-* There are a number of editor properties that can be set and used by both the editor and the Property Inspector.
+
+* There are a number of properties of the editor stack that can be set and used by both the editor and the Property Inspector. These are managed by the *revIDELibrary*.
 
 Editor Property Name | Description
 --|--
 editorDefault |
 editorEffective |
 editorEnabled |
-editorMinWidth | Minimum width of the editor. Useful for when grouping properties, for example, to ensure they all appear on the same line.
+editorLabel | The label passed in for the property
+editorMinWidth | Minimum width of the editor. Useful for when grouping properties, for example, to ensure they all appear on the same line. or both the label and the property value are visible. 
 editorMaxWidth |
 editorOptions |
-editorValue |
+editorValue |The value of the property.<br>* Don't forget to update this in the *valueChanged* handler, using the values of the controls in the editor.<br>* Call **updateProperty** after `set the editorValue of me to ...`to cause the IDE to accept and process the updated property.
 editorWidth |
+rowShowLabel |
 
 
 
 # Extending LiveCode's Property getters and setters
 
-* Implemented in `revIDELibrary`, in case you need to add some novel behavior.
+Implemented in `revIDELibrary`, in case you need to add some novel behavior. In most cases, you should just be able to have your LiveCode Builder setter and getter handle an array, and then have your Property Editor do the same.
 
 
 
@@ -124,9 +124,9 @@ In /behaviors/revinspectorgroupbehavior.livecodescript we have
          put pPropertyInfo["editor"] into tEditor
          break
    end switch
-   
+
    inspectorOpenEditor tEditor
-   
+
    # Create the editor (need to decide if it's a classic editor (clone a group) 
    # or a new widget editor, in which case it's create control.
    if there is not a stack tEditor then

@@ -1,3 +1,10 @@
+# Contents
+[Documents](https://github.com/macMikey/LCB-missing-manual/wiki/References/_edit#documents)
+[Widgets Course](https://github.com/macMikey/LCB-missing-manual/wiki/References/_edit#widgets-course)
+[LiveCode Global Webinars 2017](https://github.com/macMikey/LCB-missing-manual/wiki/References/_edit#livecode-global-2017)
+[LiveCode Global Webinars 2018](https://github.com/macMikey/LCB-missing-manual/wiki/References/_edit#livecode-global-2018)
+
+
 # Documents
 ***NOTE: The references below are to versions of the manuals that are on LiveCode's website but...they are not current.  I was able to extract current versions of some docs from the LiveCode binary. They are the versions that are on wiki pages.***
 They are located in the binary at `/Contents/Tools/Documentation/guides/`
@@ -9,6 +16,7 @@ They are located in the binary at `/Contents/Tools/Documentation/guides/`
 * [LiveCode Documentation Format Reference](https://github.com/macMikey/LCB-missing-manual/wiki/LiveCode-Documentation-Format-Reference)
 * [LiveCode Property Data Files](https://github.com/livecode/livecode-ide/blob/develop/Toolset/resources/supporting_files/property_definitions/PROPERTY_DEFINITIONS_README.md)
 
+
 # Widgets Course
 [Widgets Course](https://livecode.com/account/learning/widget-course)
 * Hello World Library
@@ -19,8 +27,10 @@ They are located in the binary at `/Contents/Tools/Documentation/guides/`
 * Modifying the Line Graph Widget
 * Additional Resources
 
+
 # LiveCode Global Webinars
 These are paywalled, and included here for reference for members of the community who have purchased access to them.
+
 ## LiveCode Global 2017
 
 [Day 1: Building Widgets with Ali Lloyd](https://livecode.com/topic/building-widgets-ali-lloyd-7pm/)
@@ -47,7 +57,6 @@ These are paywalled, and included here for reference for members of the communit
 * iOS native field
 * Child Widgets
 * Cross-platform native widgets
-
 
 [Day 5: Building Widgets with Ali Lloyd](https://livecode.com/topic/building-widgets-ali-lloyd-7pm-4/)
 * Widget properties and forwards/backwards compatibility

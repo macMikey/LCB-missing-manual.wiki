@@ -5,6 +5,7 @@ They are located in the binary at `/Contents/Tools/Documentation/guides/`
 * [Extending LiveCode Guide](https://livecode.com/topic/extending-livecode-guide/)
 * [LiveCode Builder Language Reference](https://livecode.com/topic/livecode-builder-language-reference/)
 * [LiveCode Builder Style Guide](https://livecode.com/topic/livecode-builder-style-guide/)
+* [LiveCode Builder Bytecode Reference](https://github.com/macMikey/LCB-missing-manual/wiki/LiveCode-Builder-Bytecode-Reference)
 * [LiveCode Documentation Format Reference](https://livecode.com/topic/livecode-documentation-format/)
 * [LiveCode Property Data Files](https://github.com/livecode/livecode-ide/blob/develop/Toolset/resources/supporting_files/property_definitions/PROPERTY_DEFINITIONS_README.md)
 

@@ -70,7 +70,8 @@ The property editors are generally located at
 
 # Creating Custom Property Editors
 If you want to either have a separate panel (tab) for the properties for your widget or you want to implement a property type that the other editors cannot support, you are going to be creating a custom editor.
-* Each editor is a stack with a group called "template", and a script-only-stack to be used as a behavior for the editor.
+* Each editor is a stack with a group called "template", containing all the controls, and a script-only-stack with the same name as the property editor stack (with the suffix changed to *.livecodescript) to be used as a behavior for the editor.
+* The editor stack and its behavior is stored in the *Editors* folder at the same level as the module's *.lcb* file.
 * Behaviors must implement 4 basic handlers, as well as any custom code for the editor:
 
 Handler Name | Description

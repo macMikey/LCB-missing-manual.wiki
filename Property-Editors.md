@@ -99,6 +99,8 @@ rowShowLabel |
 
 
 
+
+
 # Extending LiveCode's Property getters and setters
 
 Implemented in `revIDELibrary`, in case you need to add some novel behavior. In most cases, you should just be able to have your LiveCode Builder setter and getter handle an array, and then have your Property Editor do the same.

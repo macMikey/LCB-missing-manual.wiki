@@ -97,7 +97,34 @@ Message ( "test" , "beforeLine" )
 Message ( "test" , "afterLine" )
 ```
 
+
+
+## post
+
+Per [Bug 23945](https://quality.livecode.com/show_bug.cgi?id=23945) , the docs don't specify that *Argument* should be a ***List***. I think I would add emphasis to the datatype for Arguments, because that's going to bite someone for an hour if we don't call it out for them.
+
+**Parameters:**
+
+
+Name |Type | Description
+-- | -- | --
+Message | String | The message to dispatch.
+[ to Object ] | String | The script object to dispatch the message to.
+[ with Arguments ] | **List** | A list of arguments for the message.
+
+
+
+### Examples
+
+`post "mouseUp"`
+
+`post "menuPick" with [ pItemName ] --coercing a string into a list, the fancy way...`
+
+
+
+
 ## put empty into myVar
+
 Depending on what you intend to use myVar for, you can
 ```
 variable myVar as array

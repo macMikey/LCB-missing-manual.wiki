@@ -3,7 +3,7 @@
 * [Widgets Course](https://github.com/macMikey/LCB-missing-manual/wiki/References/_edit#widgets-course)
 * [LiveCode Global Webinars 2017](https://github.com/macMikey/LCB-missing-manual/wiki/References/_edit#livecode-global-2017) (paywall)
 * [LiveCode Global Webinars 2018](https://github.com/macMikey/LCB-missing-manual/wiki/References/_edit#livecode-global-2018) (paywall)
-* [Blog Posts]()
+* [Blog Posts](https://github.com/macMikey/LCB-missing-manual/wiki/References#blog-posts)
 
 
 # Documents
@@ -117,3 +117,14 @@ These are paywalled, and included here for reference for members of the communit
 
 
 # Blog Posts
+Some of this information, or the screenshots in the blog post, is dated, and does not exactly reflect the current state of the art. They are included, because there isn't enough learning information as it is.
+
+[Write a Widget in 8 Steps with Georgia Hutchings](https://livecode.com/write-a-widget-in-8-steps/)
+* Beginner level
+* Creating the file
+* Dependencies (`use` clauses)
+* Handlers for widget properties
+* `OnSave()`, `OnLoad()`, `OnCreate()`, `OnPaint()`
+* Creating and drawing the widget
+* Custom handlers
+* drawing curves, filling paths

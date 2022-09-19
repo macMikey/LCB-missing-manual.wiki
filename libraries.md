@@ -10,7 +10,7 @@ com.livecode.widget | Contains syntax specific to widget building such as "my wi
 com.livecode.library.iconsvg |
 com.livecode.library.widgetutils |
 
-## USEing LiveCode Script Libraries
+## USE'ing LiveCode Script Libraries
 You can also USE LiveCode Script libraries and then call their functions and handlers directly...apparently (see reply to [Bug 23944](https://quality.livecode.com/show_bug.cgi?id=23944). In the NavBar widget, the svg library is used, but it does not appear in the dictionary. Panos said that's because it is an LCS library.
 
 Therefore I infer that you can USE any LCS library..

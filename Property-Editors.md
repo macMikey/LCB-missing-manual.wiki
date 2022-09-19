@@ -9,52 +9,52 @@
 
 # Built-In Property Editors
 
-Name | Description | Default Appearance | Optional Appearance
--- | -- | -- | --
-com.livecode.pi.action |||
-com.livecode.pi.align |||
-com.livecode.pi.aligncenter |||
-com.livecode.pi.array |||
-com.livecode.pi.boolean |||
-com.livecode.pi.color |||
-com.livecode.pi.colorwithalpha |||
-com.livecode.pi.customprops |||
-com.livecode.pi.datagrid |||
-com.livecode.pi.datagridcolumns |||
-com.livecode.pi.decorations |||
-com.livecode.pi.dgcolumnbehavior |||
-com.livecode.pi.dimension |||
-com.livecode.pi.distribute |||
-com.livecode.pi.editorlist |||
-com.livecode.pi.enum |* Comma-delimited list of values to choose from<br>* Naked comma denotes an empty value||
-com.livecode.pi.equalize |||
-com.livecode.pi.file |||
-com.livecode.pi.filelist |||
-com.livecode.pi.font |||
-com.livecode.pi.geometry |||
-com.livecode.pi.gradient |||
-com.livecode.pi.gradientramp |||
-com.livecode.pi.graphiceffect |||
-com.livecode.pi.imageid |||
-com.livecode.pi.multiplechoice |||
-com.livecode.pi.navbar |||
-com.livecode.pi.nudge |||
-com.livecode.pi.number |||
-com.livecode.pi.pattern |||
-com.livecode.pi.point |||
-com.livecode.pi.radiogroup |||
-com.livecode.pi.relayer |||
-com.livecode.pi.script |||
-com.livecode.pi.set |||
-com.livecode.pi.stackfiles |||
-com.livecode.pi.string |||
-com.livecode.pi.svgicon |||
-com.livecode.pi.svgiconfilter |||
-com.livecode.pi.text |||
-com.livecode.pi.textalign |||
-com.livecode.pi.textcontents |||
-com.livecode.pi.textstyle |||
-com.livecode.pi.timezone |||
+Name | Description | Additional Parameters | Default Appearance | Optional Appearance
+-- | -- | -- | -- | --
+com.livecode.pi.action ||||
+com.livecode.pi.align ||||
+com.livecode.pi.aligncenter ||||
+com.livecode.pi.array ||||
+com.livecode.pi.boolean ||||
+com.livecode.pi.color ||||
+com.livecode.pi.colorwithalpha ||||
+com.livecode.pi.customprops ||||
+com.livecode.pi.datagrid ||||
+com.livecode.pi.datagridcolumns ||||
+com.livecode.pi.decorations ||||
+com.livecode.pi.dgcolumnbehavior ||||
+com.livecode.pi.dimension ||||
+com.livecode.pi.distribute ||||
+com.livecode.pi.editorlist ||||
+com.livecode.pi.enum |* Comma-delimited list of values to choose from<br>* Naked comma denotes an empty value|`.options`: comma-delimited list<br>`.default`: entry selected in the menu that shows the options||
+com.livecode.pi.equalize ||||
+com.livecode.pi.file ||||
+com.livecode.pi.filelist ||||
+com.livecode.pi.font ||||
+com.livecode.pi.geometry ||||
+com.livecode.pi.gradient ||||
+com.livecode.pi.gradientramp ||||
+com.livecode.pi.graphiceffect ||||
+com.livecode.pi.imageid ||||
+com.livecode.pi.multiplechoice ||||
+com.livecode.pi.navbar ||||
+com.livecode.pi.nudge ||||
+com.livecode.pi.number ||||
+com.livecode.pi.pattern ||||
+com.livecode.pi.point ||||
+com.livecode.pi.radiogroup ||||
+com.livecode.pi.relayer ||||
+com.livecode.pi.script ||||
+com.livecode.pi.set ||||
+com.livecode.pi.stackfiles ||||
+com.livecode.pi.string ||||
+com.livecode.pi.svgicon ||||
+com.livecode.pi.svgiconfilter ||||
+com.livecode.pi.text ||||
+com.livecode.pi.textalign ||||
+com.livecode.pi.textcontents ||||
+com.livecode.pi.textstyle ||||
+com.livecode.pi.timezone ||||
 
 
 

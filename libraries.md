@@ -1,4 +1,8 @@
 # Contents
+* [Main libraries to 'USE'](https://github.com/macMikey/LCB-missing-manual/wiki/libraries#main-libraries-to-use)
+* [Other Libraries](https://github.com/macMikey/LCB-missing-manual/wiki/libraries/_edit#other-libraries)
+* [USE(ing) LiveCode Script Libraries](https://github.com/macMikey/LCB-missing-manual/wiki/libraries/_edit#useing-livecode-script-libraries)
+
 
 # Main libraries to `USE`
 There are several `USE` headers that allow [LCB to load various support modules (dependencies/libraries)](https://github.com/macMikey/LCB-missing-manual/wiki/Extending-LiveCode#importing-libraries)

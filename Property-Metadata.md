@@ -15,7 +15,7 @@ Property metadata is not the same as [widget or library metadata](https://github
 * [min](https://github.com/macMikey/LCB-missing-manual/wiki/property-metadata/_edit#min)
 * [max](https://github.com/macMikey/LCB-missing-manual/wiki/property-metadata/_edit#max)
 * [step](https://github.com/macMikey/LCB-missing-manual/wiki/property-metadata/_edit#step)
-* [References] (https://github.com/macMikey/LCB-missing-manual/wiki/property-metadata/_edit#References)
+* [References](https://github.com/macMikey/LCB-missing-manual/wiki/property-metadata/_edit#References)
 
 
 # Declaring a property

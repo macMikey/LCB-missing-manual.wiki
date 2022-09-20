@@ -7,7 +7,7 @@
 
 
 # Documents
-***NOTE: The current versions of all documents should be in the LiveCode application package at `/Contents/Tools/Documentation/guides/`***
+The current versions of all documents should be in the LiveCode application package at `/Contents/Tools/Documentation/guides/`
 * [LiveCode Builder Course](https://livecode.com/topic/introduction-2/)
 * [Extending LiveCode Guide](https://github.com/macMikey/LCB-missing-manual/wiki/Extending-LiveCode)
 * [LiveCode Builder Language Reference](https://github.com/macMikey/LCB-missing-manual/wiki/LiveCode-Builder-Language-Reference)

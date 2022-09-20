@@ -1,4 +1,28 @@
-property metadata is not the same as [widget or library metadata](https://github.com/macMikey/LCB-missing-manual/wiki/metadata).
+Property metadata is not the same as [widget or library metadata](https://github.com/macMikey/LCB-missing-manual/wiki/metadata).
+
+# Contents
+* [label](https://github.com/macMikey/LCB-missing-manual/wiki/property-metadata/_edit#label)
+* [section](https://github.com/macMikey/LCB-missing-manual/wiki/property-metadata/_edit#label)
+* [editor](https://github.com/macMikey/LCB-missing-manual/wiki/property-metadata/_edit#editor)
+* [subeditor](https://github.com/macMikey/LCB-missing-manual/wiki/property-metadata/_edit#subeditor)
+* [delimiter](https://github.com/macMikey/LCB-missing-manual/wiki/property-metadata/_edit#delimiter)
+* [user_visible](https://github.com/macMikey/LCB-missing-manual/wiki/property-metadata/_edit#user_visible)
+* [read_only](https://github.com/macMikey/LCB-missing-manual/wiki/property-metadata/_edit#read_only)
+* [group](https://github.com/macMikey/LCB-missing-manual/wiki/property-metadata/_edit#group)
+* [default](https://github.com/macMikey/LCB-missing-manual/wiki/property-metadata/_edit#default)
+* [options](https://github.com/macMikey/LCB-missing-manual/wiki/property-metadata/_edit#options)
+* [subsection](https://github.com/macMikey/LCB-missing-manual/wiki/property-metadata/_edit#subsection)
+* [min](https://github.com/macMikey/LCB-missing-manual/wiki/property-metadata/_edit#min)
+* [max](https://github.com/macMikey/LCB-missing-manual/wiki/property-metadata/_edit#max)
+* [step](https://github.com/macMikey/LCB-missing-manual/wiki/property-metadata/_edit#step)
+
+
+# Declaring a property
+`property "propertyName" get <getter> set <setter>`
+The *propertyName* is what you will use in LiveCode Script when referring to the property. `get the autoHilite of widget "foo"`
+
+* The *getter* can be any LiveCode Builder expression. In many examples, this is just a variable.
+* The *setter* is the handler that is called when the property is being set, e.g. when the value is set in the Property Inspector.
 
 property metadata affects how the property appears in the widget's property inspector
 

@@ -15,6 +15,7 @@ Property metadata is not the same as [widget or library metadata](https://github
 * [min](https://github.com/macMikey/LCB-missing-manual/wiki/property-metadata/_edit#min)
 * [max](https://github.com/macMikey/LCB-missing-manual/wiki/property-metadata/_edit#max)
 * [step](https://github.com/macMikey/LCB-missing-manual/wiki/property-metadata/_edit#step)
+* [References] (https://github.com/macMikey/LCB-missing-manual/wiki/property-metadata/_edit#References)
 
 
 # Declaring a property
@@ -119,5 +120,5 @@ The amount by which a numeric property should be incremented/decremented by any 
 metadata hilitedItem.step is "1"
 ```
 
-# references
+# References
 These are supposed to be identical to those in [Property data files](https://github.com/livecode/livecode-ide/blob/develop/Toolset/resources/supporting_files/property_definitions/PROPERTY_DEFINITIONS_README.md), but note that in the files, the underscores are replaced by spaces.

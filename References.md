@@ -104,7 +104,7 @@ These are paywalled, and included here for reference for members of the communit
 [Day 4: TreeView Widget Modifiecation with Elanor Buchanan](https://livecode.com/topic/treeview-widget-modification-elanor-buchanan-2pm/)
 * Adding Features
 * Adding Libraries
-* Adding Properties
+* Adding Properties (row height, icon, expanded icon, icon size, colors)
 * Enhancing Appearance
 
 [Day 6: A Simple Gesture Library in LCB with Elanor Buchanan](https://livecode.com/topic/a-simple-gesture-library-in-lcb-elanor-buchanan-3-30pm/)

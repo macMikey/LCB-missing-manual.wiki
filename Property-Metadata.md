@@ -1,21 +1,21 @@
 Property metadata is not the same as [widget or library metadata](https://github.com/macMikey/LCB-missing-manual/wiki/metadata).
 
 # Contents
-* [label](https://github.com/macMikey/LCB-missing-manual/wiki/property-metadata/_edit#label)
-* [section](https://github.com/macMikey/LCB-missing-manual/wiki/property-metadata/_edit#label)
-* [editor](https://github.com/macMikey/LCB-missing-manual/wiki/property-metadata/_edit#editor)
-* [subeditor](https://github.com/macMikey/LCB-missing-manual/wiki/property-metadata/_edit#subeditor)
-* [delimiter](https://github.com/macMikey/LCB-missing-manual/wiki/property-metadata/_edit#delimiter)
-* [user_visible](https://github.com/macMikey/LCB-missing-manual/wiki/property-metadata/_edit#user_visible)
-* [read_only](https://github.com/macMikey/LCB-missing-manual/wiki/property-metadata/_edit#read_only)
-* [group](https://github.com/macMikey/LCB-missing-manual/wiki/property-metadata/_edit#group)
-* [default](https://github.com/macMikey/LCB-missing-manual/wiki/property-metadata/_edit#default)
-* [options](https://github.com/macMikey/LCB-missing-manual/wiki/property-metadata/_edit#options)
-* [subsection](https://github.com/macMikey/LCB-missing-manual/wiki/property-metadata/_edit#subsection)
-* [min](https://github.com/macMikey/LCB-missing-manual/wiki/property-metadata/_edit#min)
-* [max](https://github.com/macMikey/LCB-missing-manual/wiki/property-metadata/_edit#max)
-* [step](https://github.com/macMikey/LCB-missing-manual/wiki/property-metadata/_edit#step)
-* [References](https://github.com/macMikey/LCB-missing-manual/wiki/property-metadata/_edit#References)
+* [label](https://github.com/macMikey/LCB-missing-manual/wiki/property-metadata/#label)
+* [section](https://github.com/macMikey/LCB-missing-manual/wiki/property-metadata/#label)
+* [editor](https://github.com/macMikey/LCB-missing-manual/wiki/property-metadata/#editor)
+* [subeditor](https://github.com/macMikey/LCB-missing-manual/wiki/property-metadata/#subeditor)
+* [delimiter](https://github.com/macMikey/LCB-missing-manual/wiki/property-metadata/#delimiter)
+* [user_visible](https://github.com/macMikey/LCB-missing-manual/wiki/property-metadata/#user_visible)
+* [read_only](https://github.com/macMikey/LCB-missing-manual/wiki/property-metadata/#read_only)
+* [group](https://github.com/macMikey/LCB-missing-manual/wiki/property-metadata/#group)
+* [default](https://github.com/macMikey/LCB-missing-manual/wiki/property-metadata/#default)
+* [options](https://github.com/macMikey/LCB-missing-manual/wiki/property-metadata/#options)
+* [subsection](https://github.com/macMikey/LCB-missing-manual/wiki/property-metadata/#subsection)
+* [min](https://github.com/macMikey/LCB-missing-manual/wiki/property-metadata/#min)
+* [max](https://github.com/macMikey/LCB-missing-manual/wiki/property-metadata/#max)
+* [step](https://github.com/macMikey/LCB-missing-manual/wiki/property-metadata/#step)
+* [References](https://github.com/macMikey/LCB-missing-manual/wiki/property-metadata/#References)
 
 
 # Declaring a property

@@ -128,3 +128,40 @@ Some of this information, or the screenshots in the blog post, is dated, and doe
 * Creating and drawing the widget
 * Custom handlers
 * drawing curves, filling paths
+
+
+[The Evolution of Dragons with Ian Macphail](https://livecode.com/the-evolution-of-dragons/)
+* Fractal example
+* `OnPaint()`
+* Canvas `fill` and `stroke`
+
+
+[Testing And Building LiveCode Builder With Tests with Peter Brett](https://livecode.com/testing-and-builder-livecode-builder-with-tests/)
+* Discussion of unit testing using LiveCode Builder
+* uses com.livecode.unittest
+* uses `test`, which is an assertion (evaluates to true/false)
+* A couple of examples
+
+
+[Using Infinite LiveCode for Android to Create Native Controls and Wrap OS APIs with Ali Lloyd](https://livecode.com/using-infinite-livecode-for-android-to-create-native-controls-and-wrap-os-apis/)
+* Android widget template
+* Modifying for different controls
+* Adding event listeners
+* Background audio library
+* Android Print Library
+
+
+[LiveCode Widgets: Modifying the Line Chart with Monte Goulding](https://livecode.com/livecode-widgets-modifying-the-line-chart/)
+* Adding a `showLines` property
+* Adding `markerStyle` property
+
+
+[LiveCode Widgets: More Line Chart Madness with Monte Goulding](https://livecode.com/livecode-widgets-more-line-chart-madness/)
+* Implement SVG Icon Line Markers
+* Implement markerScale
+
+
+[Android audio recording library using Java FFI with Ali Lloyd](https://livecode.com/android-audio-recording-library-using-java-ffi/)
+* Foreign handler
+* Permissions in the manifest
+* Building the library and using it

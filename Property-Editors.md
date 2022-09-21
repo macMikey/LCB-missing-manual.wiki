@@ -83,7 +83,8 @@ and your editor metadata would be:
 
 `metadata someProperty.editor is "community.livecode.myWidget.editor.myData"`
 
-* Behaviors must implement 4 basic handlers, as well as any custom code for the editor:
+## Custom Property Editor Behaviors
+Behaviors must implement 4 basic handlers, as well as any custom code for the editor:
 
 Handler Name | Description
 --|--
@@ -93,7 +94,7 @@ editorUpdate | Called when the property value is set, including:<br>* Property I
 valueChanged | * Call when the value of the property changes to process it.<br>* The following lines are necessary to cause the property to be applied:<br>`set the editorValue of me to ...`<br>`updateProperty`
 
 
-* There are a number of properties of the editor stack that can be set and used by both the editor and the Property Inspector. These are managed by the *revIDELibrary*.
+There are a number of properties of the editor stack that can be set and used by both the editor and the Property Inspector. These are managed by the *revIDELibrary*.
 
 Editor Property Name | Description
 --|--

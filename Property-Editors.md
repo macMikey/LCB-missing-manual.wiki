@@ -80,6 +80,7 @@ If you have a widget called *community.livecode.myWidget* then your directory wo
 <img width="491" alt="Screen Shot 2022-09-21 at 19 51 34" src="https://user-images.githubusercontent.com/10867016/191629536-71e17760-a35e-4f2e-85b3-8f1e972a0552.png">
 
 and your editor metadata would be:
+
 `metadata someProperty.editor is "community.livecode.myWidget.editor.myData"`
 
 * Behaviors must implement 4 basic handlers, as well as any custom code for the editor:

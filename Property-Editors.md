@@ -35,8 +35,10 @@ com.livecode.pi.gradient ||||
 com.livecode.pi.gradientramp ||||
 com.livecode.pi.graphiceffect ||||
 com.livecode.pi.imageid ||||
+com.livecode.pi.integer | synonym for `com.livecode.pi.number ` |||
 com.livecode.pi.multiplechoice ||||
 com.livecode.pi.navbar ||||
+com.livecode.pi.nowraptext | synonym for `com.livecode.pi.text` |||
 com.livecode.pi.nudge ||||
 com.livecode.pi.number ||||
 com.livecode.pi.pattern ||||
@@ -47,6 +49,7 @@ com.livecode.pi.script ||||
 com.livecode.pi.set ||||
 com.livecode.pi.stackfiles ||||
 com.livecode.pi.string ||||
+com.livecode.pi.styledtext | synonym for `com.livecode.pi.textcontents` |||
 com.livecode.pi.svgicon ||||
 com.livecode.pi.svgiconfilter ||||
 com.livecode.pi.text ||||

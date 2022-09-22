@@ -85,7 +85,7 @@ If you have a widget called *community.livecode.myWidget*, and you decide to cal
 
 Your editor metadata would be:
 
-`metadata \<propertyName\>.editor is "community.livecode.myWidget.editor.myData"`
+`metadata <propertyName>.editor is "community.livecode.myWidget.editor.myData"`
 
 The first line of your editor behavior stack would be:
 

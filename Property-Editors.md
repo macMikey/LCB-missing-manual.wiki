@@ -78,8 +78,8 @@ If you want to either have a separate panel (tab) for the properties for your wi
 * The *behavior* stack must [implement required editor behaviors](https://github.com/macMikey/LCB-missing-manual/wiki/Property-Editors#custom-property-editor-behaviors).
 * The **metadata** **.editor** line for the property just uses the full name of the editor stack (minus the suffix).
 
-### Example
-If you have a widget called *community.livecode.myWidget* then your directory would look like this:
+### Example:
+If you have a widget called *community.livecode.myWidget*, your directory would look like this:
 <img width="491" alt="Screen Shot 2022-09-21 at 19 51 34" src="https://user-images.githubusercontent.com/10867016/191629536-71e17760-a35e-4f2e-85b3-8f1e972a0552.png">
 
 and your editor metadata would be:

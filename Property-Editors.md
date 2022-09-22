@@ -68,9 +68,12 @@ If you need to examine the built-in editors, they are generally located at
 
 
 # Creating Custom Property Editors
-If you want to either have a separate panel (tab) for the properties for your widget or you want to implement a property type that the other editors cannot support, you are going to be creating a custom editor.
-* Editor stacks and their behaviors are stored in the *Editors* folder at the same level as the module's *.lcb* file.
-* Editor stack names are of the form *\<id\>.editor.editorName.livecode*, and their behavior stacks *\<id\>.editor.editorName.behavior.livecodescript*.
+If you want to either have a separate panel (tab) for the properties for your widget or you want to implement a property type that the other editors cannot support, you are going to be creating a custom editor stack. This stack will be loaded into the Property Inspector either inline or as its own panel (tab), depending on how you configure the metadata for the property.
+
+## Specifications for Custom Property Editors
+* Custom property editors are implemented as separate stacks.
+* Store custom editors and their behaviors are stored in the *Editors* folder at the same level as the module's *.lcb* file.
+* Editor stack names are of the form *\<id\>.editor.editorName.livecode* (where \<id\> is the id of the widget), and their behavior stacks *\<id\>.editor.editorName.behavior.livecodescript*.
 * Each editor is a stack with a group called "template", containing all the controls
 * The **metadata** **.editor** line for the property just uses the full name of the editor stack (minus the suffix).
 

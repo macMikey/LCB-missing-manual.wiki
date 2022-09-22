@@ -91,6 +91,9 @@ I have [two lists of property names that LCB states are to be handled with care]
 
 
 
+## private vs. public
+Definitions are [private by default](https://github.com/macMikey/LCB-missing-manual/wiki/LiveCode-Builder-Language-Reference#definitions)
+
 ## Rebuilding during debugging using the Extension Builder
 
 1. You do not have to re-load the .lcb file to re-build/re-test, but, there is no "clear" button for the output/log, and re-testing does not clear it, so the fastest way to get a clear output/log field is to re-load.

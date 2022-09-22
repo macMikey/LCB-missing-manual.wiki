@@ -87,8 +87,10 @@ and your editor metadata would be:
 
 `metadata someProperty.editor is "community.livecode.myWidget.editor.myData"`
 
-The first line of your editor behavior stack would be
+The first line of your editor behavior stack would be:
+
 `script "community.livecode.myWidget.editor.myData"`
+
 
 ## Custom Property Editor Behaviors
 Behaviors must implement 4 basic handlers, as well as any custom code for the editor:

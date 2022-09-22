@@ -1,6 +1,5 @@
 # Contents
 * [Built-In Property Editors](https://github.com/macMikey/LCB-missing-manual/wiki/Property-Editors/#built-in-property-editors)
-* [Location in the LiveCode Bundle](https://github.com/macMikey/LCB-missing-manual/wiki/Property-Editors/#property-editors)
 * [Creating Custom Property Editors](https://github.com/macMikey/LCB-missing-manual/wiki/Property-Editors/#creating-custom-property-editors)
 * [Extending LiveCode's Property Getters and Setters](https://github.com/macMikey/LCB-missing-manual/wiki/Property-Editors/#property-getters-and-setters)
 * [References](https://github.com/macMikey/LCB-missing-manual/wiki/Property-Editors/_edit#references)
@@ -59,8 +58,8 @@ com.livecode.pi.timezone ||||
 
 
 
-# Location in the LiveCode Bundle 
-The property editors are generally located at
+### Location in the LiveCode Bundle 
+If you need to examine the built-in editors, they are generally located at
 `Contents/Tools/Toolset/palettes/inspector/editors/com.livecode.pi.*`
 
 **NOTE** There are also editors that are not enumerated, above. example. com.livecode.pi.integer

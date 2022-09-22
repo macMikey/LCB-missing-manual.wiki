@@ -75,8 +75,9 @@ If you want to either have a separate panel (tab) for the properties for your wi
 
 ## Specifications for Custom Property Editors
 * Custom property editors are implemented as separate stacks.
-* Store custom editors and their behaviors are stored in the *Editors* folder at the same level as the module's *.lcb* file.
+* Store custom editors and their behaviors in the *Editors* folder at the same level as the module's *.lcb* file.
 * Editor stack names are of the form *\<id\>.editor.editorName.livecode* (where \<id\> is the id of the widget), and their behavior stacks *\<id\>.editor.editorName.behavior.livecodescript*.
+* Make sure the editor stack's name is the same as the filename (without the suffix): *\<id\>.editor.editorName*
 * Each editor is a stack with a group called "template", containing all the controls
 * The *behavior* stack must [implement required editor behaviors](https://github.com/macMikey/LCB-missing-manual/wiki/Property-Editors#custom-property-editor-behaviors).
 * The **metadata** **.editor** line for the property just uses the full name of the editor stack (minus the suffix).

@@ -1,6 +1,6 @@
 # Contents
 * [Documents](https://github.com/macMikey/LCB-missing-manual/wiki/References/documents)
-* [Widgets Course](https://github.com/macMikey/LCB-missing-manual/wiki/References/widgets-course)
+* [Widgets Course](https://github.com/macMikey/LCB-missing-manual/wiki/References#widgets-course)
 * [LiveCode Global Webinars 2017](https://github.com/macMikey/LCB-missing-manual/wiki/References/livecode-global-2017) (paywall)
 * [LiveCode Global Webinars 2018](https://github.com/macMikey/LCB-missing-manual/wiki/References/#livecode-global-2018) (paywall)
 * [Blog Posts](https://github.com/macMikey/LCB-missing-manual/wiki/References#blog-posts)

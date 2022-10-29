@@ -33,7 +33,7 @@ if myVar is a string -- yes
 
 
 
-## inline documentation
+## Inline documentation
 In case you missed it: to write documentation for your widget that will appear in the LiveCode dictionary, the comment block must begin with `/**` (two asterisks), not `/*`
 
 

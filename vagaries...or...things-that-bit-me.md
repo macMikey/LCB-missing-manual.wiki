@@ -32,6 +32,12 @@ if myVar is a string -- yes
 
 
 
+
+## inline documentation
+In case you missed it: to write documentation for your widget that will appear in the LiveCode dictionary, the comment block must begin with `/**` (two asterisks), not `/*`
+
+
+
 ## `is not`, `is not a`
 
 * `is not a` (for checking a variable type, for instance) is not valid, ever.

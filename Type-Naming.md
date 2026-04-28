@@ -1,5 +1,6 @@
 # Type Naming in LiveCode Builder
 From `/livecode/docs/specs/lcb-type-naming.md`
+
 Copyright 2015 LiveCode Ltd.
 
 ## Introduction
